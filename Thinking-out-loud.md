@@ -3,7 +3,9 @@
 * a User can belong to an Organization
 * an Organization has one User admin
 * an Organization has different Jobs
-* a Job has a Strategy that configures the crawler
+* a Job has a Strategy that
+  * configures the crawler
+  * defines the max number of resources
 * a Job is ultimately a series of Runs
 * a Run holds the events that affected the state of a Job
 * Runs are sequential, they never collide
@@ -13,3 +15,21 @@
   * assertion events: Assertion
 * replaying these events is enough to retrieve the state of a JobActor (not fully implemented)
 * the state of a JobActor is a Run, plus a maintained view of some data (eg. number of errors, known urls)
+* the data is never deleted from the store (cf. CQRS architecture)
+* a JobData is the summary of information that the user cares about (number of errors, warnings, resources, etc.)
+* a Job's history is made of JobDatas (not strictly like that, but not far at all)
+
+### drawbacks
+
+* Run does not exist from the user perspective
+* no sharing of retrieved resources across Jobs
+* as the discovery and assertion phases are unified, no way to let the user configure how and on what resources assertions should be made
+
+## proposal
+
+* remove the notion of Run: keep it at the Job level
+* JobData can either be:
+  * a query in the store
+  * a data structure maintained in the JobActor
+  * it's a trade-off between "easy to develop" and "saving a complex query for the store"
+* decouple discovery and assertion phase
