@@ -27,9 +27,27 @@
 
 ## proposal
 
-* remove the notion of Run: keep it at the Job level
-* JobData can either be:
+### remove the notion of Run
+
+keep the information at the Job level
+
+### JobData
+
+It can either be
   * a query in the store
   * a data structure maintained in the JobActor
-  * it's a trade-off between "easy to develop" and "saving a complex query for the store"
-* decouple discovery and assertion phase
+
+It's a trade-off between "easy to develop" and "saving a complex query for the store"
+
+### decouple discovery and assertion phase
+
+### data flow
+
+The result of the crawl is
+* local copy of the resources
+* this includes HTTP headers
+* metadata (eg. extracted links)
+
+A job can be seen as a function from a crawl-result to a list of Assertions.
+
+The report
