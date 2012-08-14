@@ -78,4 +78,4 @@ The invariant says what happens when we detect that a resource is created, delet
   * the number of resources we discover
   * what kind of resources we crawl first
   * the number of resources we can send to the assertors, and which ones
-  * share the numbers across several crawls and joba
+  * share the numbers across several crawls and jobs
