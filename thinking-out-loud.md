@@ -29,7 +29,8 @@
 
 ### remove the notion of Run
 
-keep the information at the Job level
+* stop spreading the information across Runs
+* keep the information at the Job level
 
 ### JobData
 
@@ -54,7 +55,7 @@ The result of the crawl is
 * local copy of the resources, this includes HTTP headers
 * metadata (eg. extracted links)
 
-A job can be seen as a function from a crawl-result to a list of Assertions. It obviously relies on Assertors, being internal or external.
+A job can be seen as a function from a crawl-result to a list of Assertions.
 
 The following invariant holds:
 
@@ -62,4 +63,19 @@ The following invariant holds:
 
 In English: the current jobData and report (including all the derivate views) are a function of the result of applying the jobs (through the relevant Assertors) to the result of a crawl, and then aggregating the data.
 
-The invariant says what happens when we detect that a resource is new, deleted or updated.
+The invariant says what happens when we detect that a resource is created, deleted or updated.
+
+### pros
+
+* simplifies architecture
+* better workflow for user
+* prepare the filed for the external Assertors
+
+## open questions
+
+* how to unify
+  * pricing strategy that relies on a "maximum number of resources"
+  * the number of resources we discover
+  * what kind of resources we crawl first
+  * the number of resources we can send to the assertors, and which ones
+  * share the numbers across several crawls and joba
