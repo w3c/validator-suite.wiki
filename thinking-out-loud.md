@@ -41,13 +41,25 @@ It's a trade-off between "easy to develop" and "saving a complex query for the s
 
 ### decouple discovery and assertion phase
 
+1. user enters url entrypoint
+2. the crawler starts discovering as many resources as possible (upper limit?)
+3. user sets up jobs
+  * filters out discovered resources
+  * make assertor calls
+4. we maintain a report view from assertor call results
+
 ### data flow
 
 The result of the crawl is
-* local copy of the resources
-* this includes HTTP headers
+* local copy of the resources, this includes HTTP headers
 * metadata (eg. extracted links)
 
-A job can be seen as a function from a crawl-result to a list of Assertions.
+A job can be seen as a function from a crawl-result to a list of Assertions. It obviously relies on Assertors, being internal or external.
 
-The report
+The following invariant holds:
+
+(jobData, report) = jobs.map(job => job(crawlResult)).flatten
+
+In English: the current jobData and report (including all the derivate views) are a function of the result of applying the jobs (through the relevant Assertors) to the result of a crawl, and then aggregating the data.
+
+The invariant says what happens when we detect that a resource is new, deleted or updated.
