@@ -61,9 +61,9 @@ git pull
 
 ### update initial data
 
-``bash
+```bash
 ../Play20/play -Dconfig.file="conf/prod.conf" 'run-main org.w3.vs.Main'
-``
+```
 
 ### update code
 
