@@ -83,6 +83,8 @@ git pull
 
 ## start Validator Suite
 
+Use `ctrl-c` to stop the previous instance, then restart
+
 ```bash
 target/start -Dhttp.port=11000 -Dconfig.file="conf/prod.conf"
 ```
