@@ -1,1 +1,1 @@
-* [sysadmin](how do deal with Snapshot and Production instances)
+* [how do deal with Snapshot and Production instances](sysadmin)
