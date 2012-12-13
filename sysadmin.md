@@ -61,6 +61,8 @@ git pull
 
 ### update initial data
 
+After real launch, this should be **deprecated** and replaced with code to update existing data.
+
 ```bash
 ../Play20/play -Dconfig.file="conf/prod.conf" 'run-main org.w3.vs.Main'
 ```
@@ -77,12 +79,6 @@ git pull
 
 ```bash
 ../Play20/play clean compile stage
-```
-
-## update initial data
-
-```bash
-../Play20/play -Dconfig.file="conf/prod.conf" 'run-main org.w3.vs.Main'
 ```
 
 ## start Validator Suite
