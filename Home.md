@@ -1,1 +1,1 @@
-* [how do deal with Snapshot and Production instances](sysadmin)
+* [how do deal with Snapshot and Production instances](wiki/sysadmin)
