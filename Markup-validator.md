@@ -21,6 +21,18 @@ cd markup-validator
 sed -i "s|^.*#Base.*$|  Base = $(pwd)|" htdocs/config/validator.conf
 ```
 
+Configure environment:
+
+```bash
+export W3C_VALIDATOR_CFG="$(pwd)/htdocs/config/validator.conf"
+```
+
+Test that everything is ok:
+
+```bash
+./httpd/cgi-bin/check uri=http://www.w3.org/ output=ucn
+```
+
 ## docs
 
 ### related to installation
