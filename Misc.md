@@ -1,6 +1,6 @@
 ## export/import database for local testing
 
-### export
+### export (on `hosey.w3.org`)
 
 ``` bash
 cd /tmp
@@ -15,7 +15,7 @@ One-liner (from `/tmp`)
 rm -Rf dump* && mongodump --db vs --out /tmp/dump/ && tar cvzf dump.tgz dump/
 ```
 
-### import
+### import (local)
 
 ``` bash
 cd /tmp
