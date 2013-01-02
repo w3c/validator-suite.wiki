@@ -9,10 +9,10 @@ mongodump --db vs --out /tmp/dump/
 tar cvzf dump.tgz dump/
 ```
 
-One-liner
+One-liner (from `/tmp`)
 
 ``` bash
-validator@hosey:/tmp$ rm -Rf dump* && mongodump --db vs --out /tmp/dump/ && tar cvzf dump.tgz dump/
+rm -Rf dump* && mongodump --db vs --out /tmp/dump/ && tar cvzf dump.tgz dump/
 ```
 
 ### import
@@ -20,12 +20,12 @@ validator@hosey:/tmp$ rm -Rf dump* && mongodump --db vs --out /tmp/dump/ && tar 
 ``` bash
 cd /tmp
 scp validator@hosey:/tmp/dump.tgz /tmp/
-tar xvzf dump.tgz ^C
+tar xvzf dump.tgz
 mongorestore --drop /tmp/dump/vs/ --db "vs-test"
 ```
 
-One-liner
+One-liner (from `/tmp`)
 
 ``` bash
-betehess@tightlips:/tmp$ scp validator@hosey:/tmp/dump.tgz /tmp/ && tar xvzf dump.tgz && mongorestore --drop /tmp/dump/vs/ --db "vs-test"
+scp validator@hosey:/tmp/dump.tgz /tmp/ && tar xvzf dump.tgz && mongorestore --drop /tmp/dump/vs/ --db "vs-test"
 ```
