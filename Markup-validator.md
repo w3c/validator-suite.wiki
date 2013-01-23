@@ -47,3 +47,27 @@ Test that everything is ok:
 * http://www.rexswain.com/cgi-bin/environment.cgi
 * https://alisterwest.com/code/post-image-to-cgi-script
 * http://stackoverflow.com/questions/2224158/how-can-i-send-post-and-get-data-to-a-perl-cgi-script-via-the-command-line
+
+## debugging
+
+This will save the form in `test.out`
+
+``` perl
+my $q = CGI->new();
+open (OUT,'>>','test.out') || die;
+$q->save(\*OUT);
+```
+
+This will dump the stacktrace
+
+``` perl
+use Devel::StackTrace;
+print STDERR Devel::StackTrace->new->as_string; 
+```
+
+This will dump the content of a complex structure
+
+``` perl
+use Data::Dumper qw(Dumper);
+print STDERR Dumper(\%{$File->{Opt}});
+```
