@@ -13,10 +13,15 @@ service php-fcgi restart
 service nginx restart
 ```
 
-Test with
+### test
+
 ``` bash
 GET 'http://localhost:11010/check.php?uri=http%3A%2F%2Fwww.w3.org&format=xml'
 ```
+
+### documentation
+
+* http://nginxlibrary.com/php-fastcgi/
 
 ## Quercus-related stuff
 
