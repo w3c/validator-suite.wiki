@@ -1,6 +1,7 @@
 ## Installation notes
 
-* https://gist.github.com/c83e02b55e0288c72409
+* [Installing Graphite from Source](https://gist.github.com/c83e02b55e0288c72409)
+* [additional notes](http://linuxracker.com/2012/03/31/setting-up-graphite-server-on-debian-squeeze/)
 
 ## common problems
 
