@@ -6,7 +6,8 @@
 apt-get install nginx php5-cgi php5-intl php5-curl
 hg clone https://dvcs.w3.org/hg/i18n-checker/
 cd PATH_TO_VALIDATOR_SUITE
-cp conf/i18n-checker/i18-checker.conf /etc/nginx/conf.d/i18n-checker.conf
+cp conf/i18n-checker/i18-checker.conf /etc/nginx/sites-available/i18n-checker.conf
+ln -s /etc/nginx/sites-available/i18n-checker.conf /etc/nginx/sites-enabled/
 cp conf/i18n-checker/php-fcgi /etc/init.d/php-fcgi
 service php-fcgi restart
 service nginx restart
