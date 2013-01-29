@@ -2,3 +2,4 @@
 * [markup validator](wiki/markup-validator)
 * [i18n checker](wiki/i18n-checker)
 * [random and tips](wiki/misc)
+* [Graphite server](wiki/graphite)
