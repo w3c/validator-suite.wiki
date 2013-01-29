@@ -3,7 +3,7 @@
 ### install
 
 ``` bash
-apt-get install nginx php5-cgi php5-intl
+apt-get install nginx php5-cgi php5-intl php5-curl
 hg clone https://dvcs.w3.org/hg/i18n-checker/
 cd i18n-checker
 cp conf/i18n-checker/i18-checker.conf /etc/nginx/conf.d/i18n-checker.conf
