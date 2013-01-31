@@ -29,3 +29,10 @@ One-liner (from `/tmp`)
 ``` bash
 scp validator@hosey:/tmp/dump.tgz /tmp/ && tar xvzf dump.tgz && mongorestore --drop /tmp/dump/vs/ --db "vs-test"
 ```
+
+### access the logs
+
+``` bash
+ssh validator@hosey.w3.org
+grep http://www.parl.gc.ca validator-suite-prod/logs/application.log | grep validator_nu | wc -l
+```
