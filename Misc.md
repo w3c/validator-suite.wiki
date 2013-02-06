@@ -51,5 +51,6 @@ grep http://www.parl.gc.ca validator-suite-prod/logs/application.log | grep vali
 * use the following filters in bash
 
 ```
-cat logs.txt | egrep 'Cache|JobActor' | egrep -o 'http.*$' | awk '!x[$0]++'
+cat logs.txt | egrep 'Cache|JobActor' | egrep -o 'http.*$' | sort | uniq | awk '{print "\""$0"\",";}'
 ```
+
