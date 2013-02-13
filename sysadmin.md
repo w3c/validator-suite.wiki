@@ -57,7 +57,7 @@ git pull
 Alternatively, you can do the following:
 
 ```bash
-../Play20/play 'run 8080'
+../Play20-SNAPSHOT/play 'run 8080'
 ```
 
 ## production instance
