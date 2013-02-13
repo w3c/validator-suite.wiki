@@ -51,6 +51,12 @@ git pull
 ### run in dev mode
 
 ```bash
+../Play20-SNAPSHOT/play -Dhttp.port=8080 -Dconfig.file="conf/application.conf" start
+```
+
+Alternatively, you can do the following:
+
+```bash
 ../Play20/play 'run 8080'
 ```
 
