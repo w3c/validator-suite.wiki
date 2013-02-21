@@ -3,3 +3,4 @@
 * [i18n checker](wiki/i18n-checker)
 * [random and tips](wiki/misc)
 * [Graphite server](wiki/graphite)
+* [notes](wiki/notes)
