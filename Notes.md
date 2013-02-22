@@ -43,3 +43,5 @@ case class JobUpdate(
   status: 
 
 
+
+![http://www.w3.org/2013/02/22-vs-runeventbus-architecture.png](http://www.w3.org/2013/02/22-vs-runeventbus-architecture.png)
