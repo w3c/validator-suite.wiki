@@ -4,3 +4,4 @@
 * [random and tips](wiki/misc)
 * [Graphite server](wiki/graphite)
 * [notes](wiki/notes)
+* [labels](wiki/Label-conventions)
