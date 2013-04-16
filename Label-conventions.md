@@ -1,4 +1,3 @@
-
 #
 ### Types:
 * `bug` a bug _(closed by a commit)_
