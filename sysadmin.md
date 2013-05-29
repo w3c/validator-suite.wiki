@@ -84,7 +84,7 @@ git pull
 ## stage the project
 
 ```bash
-../Play20/play run-main org.w3.vs.Main build-js # /!\ build javascripts before staging
+../Play20/play 'run-main org.w3.vs.Main build-js' # /!\ build javascripts before staging
 ../Play20/play clean compile stage
 ```
 
