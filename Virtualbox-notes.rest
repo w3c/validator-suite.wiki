@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 Here is a tutorial on how to effectively use VirtualBox for deploying and testing VS.
 
@@ -9,4 +9,5 @@ I had documented my initial notes at:
 
 The accent is put on how to be effective in Puppet testing, which takes place within the W3C architecture.
 
-# 
+## @@@
+
