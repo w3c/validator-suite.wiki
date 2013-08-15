@@ -10,5 +10,64 @@ I had documented my initial notes at:
 
 The accent is put on how to be effective in Puppet testing, which takes place within the W3C architecture.
 
-## @@@
+VirtualBox configuration
+========================
 
+Make sure you have activated `vboxnet0`: File -> Preferences -> Network -> vboxnet0.
+
+In Wheezy-based VirtualBox VM
+=============================
+
+* VM -> Network -> Adapter 1 -> NAT (adapter type = PCnet-FAST III)
+* VM -> Network -> Adapter 2 -> Host-only Adapter (vboxnet0/Allow All) 
+* adapter type = PCnet-FAST III
+
+```bash
+$ sudo apt-get install emacs puppet puppet-el git
+```
+
+```bash
+$ git config --global user.name "Alexandre Bertails"
+$ git config --global user.email bertails@w3.org
+```
+
+```bash
+$ grep eth1 /etc/network/interfaces
+allow-hotplug eth1
+iface eth1 inet dhcp
+$ sudo ifup eth1
+```
+
+```bash
+$ cat .ssh/config
+Host *
+   ControlMaster auto
+   ControlPath ~/.ssh/master-%r@%h:%p
+   ServerAliveInterval 15
+   ForwardAgent yes
+
+Host verity.w3.org
+   ProxyCommand ssh bertails@jay.w3.org -W %h:%p
+```
+
+```bash
+$ rsync -avz root@verity.w3.org:/etc/puppet/modules/* verity-modules
+$ git clone bertails@verity.w3.org:/u/puppet
+$ cd puppet/ && git checkout master
+$ grep modulepath /etc/puppet/puppet.conf
+modulepath=$confdir/modules:/usr/share/puppet/modules:/home/monkey/puppet/modules:/home/monkey/verity-modules
+```
+
+other
+=====
+
+* if the system remembers the previous MAC address (eg. you cloned the machine)
+
+-> empty /etc/udev/rules.d/70-persistent-net.rules
+
+* to propagate your SSH key to sudo
+
+```bash
+$ sudo visudo
+Defaults        env_keep+=SSH_AUTH_SOCK
+```
