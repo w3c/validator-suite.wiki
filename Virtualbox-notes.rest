@@ -1,4 +1,5 @@
-## Introduction
+Introduction
+============
 
 Here is a tutorial on how to effectively use VirtualBox for deploying and testing VS.
 
