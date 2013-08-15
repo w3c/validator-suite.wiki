@@ -5,3 +5,4 @@
 * [Graphite server](wiki/graphite)
 * [notes](wiki/notes)
 * [labels](wiki/Label-conventions)
+* [VirtualBox notes](wiki/vbox-notes)
