@@ -9,7 +9,7 @@ VirtualBox configuration
 ========================
 
 * reboot your computer after installing VirtualBox, this will save you some troubles
-* make sure you have activated ``vboxnet0``: File -> Preferences -> Network -> vboxnet0.
+* make sure you have activated ``vboxnet0``: File -> Preferences -> Network -> vboxnet0. This will be used by the VMs to get a DHCP servers. The range of addresses is ``192.168.56.*``.
 
 Helper scripts
 ==============
@@ -22,12 +22,13 @@ You need a few tools first:
 $ sudo apt-get install qemu-utils lvm2
 ```
 
-A few useful commands
+Let's say you want to clone the ``Wheezy`` VM into ``Test``, and expect it to be use ``test`` as its FQDN, and use ``27`` as its last octet for the IP address:
 
 ```bash
-
+$ ./vbox-prepare Wheezy Test test 27
+$ grep local /etc/hosts
+192.168.56.27   local local.w3.org
 ```
-
 
 How the typical VM is made
 ==========================
