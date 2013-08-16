@@ -22,10 +22,10 @@ You need a few tools first:
 $ sudo apt-get install qemu-utils lvm2
 ```
 
-Let's say you want to clone the ``Wheezy`` VM into ``Test``, and expect it to be use ``test`` as its FQDN, and use ``27`` as its last octet for the IP address:
+Let's say you want to clone the ``Wheezy`` VM into ``Local``, and expect it to be use ``local`` as its FQDN, and ``27`` as its last octet for the IP address:
 
 ```bash
-$ ./vbox-prepare Wheezy Test test 27
+$ ./vbox-prepare Wheezy Local local 27
 $ grep local /etc/hosts
 192.168.56.27   local local.w3.org
 ```
