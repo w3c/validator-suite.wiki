@@ -1,22 +1,34 @@
 Introduction
 ============
 
-Here is a tutorial on how to effectively use VirtualBox for deploying and testing VS.
-
-I had documented my initial notes at:
-
-* https://lists.w3.org/Archives/Team/w3t-sys/2013MarApr/0538.html
-* https://lists.w3.org/Archives/Team/w3t-sys/2013MarApr/0545.html
+This page is a tutorial on how to effectively use VirtualBox for deploying and testing VS.
 
 The accent is put on how to be effective in Puppet testing, which takes place within the W3C architecture.
 
 VirtualBox configuration
 ========================
 
-Make sure you have activated ``vboxnet0``: File -> Preferences -> Network -> vboxnet0.
+* reboot your computer after installing VirtualBox, this will save you some troubles
+* make sure you have activated ``vboxnet0``: File -> Preferences -> Network -> vboxnet0.
 
-In Wheezy-based VirtualBox VM
-=============================
+Helper scripts
+==============
+
+We had developed some scripts to helping managing VirtualBox VMs. They are under the ``bin`` directory.
+
+You need a few tools first:
+
+```bash
+# sudo apt-get install qemu-utils lvm2
+```
+
+
+
+
+How the typical VM is made
+==========================
+
+In practice, you just clone an existing VM. As an VM instance is local to a VirtualBox installation (some metadata gets associated with the VM), you need to export/import a ``ova`` archive if you want to share it.
 
 Network
 -------
@@ -33,14 +45,14 @@ The minimum stuff to get started.
 $ sudo apt-get install emacs puppet puppet-el git
 ```
 
-Basic git configuration
+Basic git configuration.
 
 ```bash
 $ git config --global user.name "Alexandre Bertails"
 $ git config --global user.email bertails@w3.org
 ```
 
-Basic network configuration
+Basic network configuration.
 
 ```bash
 $ grep eth1 /etc/network/interfaces
