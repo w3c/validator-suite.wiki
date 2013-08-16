@@ -19,10 +19,14 @@ We had developed some scripts to helping managing VirtualBox VMs. They are under
 You need a few tools first:
 
 ```bash
-# sudo apt-get install qemu-utils lvm2
+$ sudo apt-get install qemu-utils lvm2
 ```
 
+A few useful commands
 
+```bash
+
+```
 
 
 How the typical VM is made
