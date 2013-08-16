@@ -114,3 +114,8 @@ other
 $ sudo visudo
 Defaults        env_keep+=SSH_AUTH_SOCK
 ```
+
+TODO
+====
+
+* make the setup more generic
