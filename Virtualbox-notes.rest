@@ -106,6 +106,7 @@ mount puppet 2> /dev/null && mount verity-modules
 ```
 
 Note:
+
 * ``10.0.2.2`` in VirtualBox is always the IP address of the Host.
 * the ``vbox-prepare`` script updates the network and fstab configurations for you
 
