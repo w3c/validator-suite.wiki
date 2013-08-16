@@ -33,7 +33,9 @@ $ grep local /etc/hosts
 How the typical VM is made
 ==========================
 
-In practice, you just clone an existing VM. As an VM instance is local to a VirtualBox installation (some metadata gets associated with the VM), you need to export/import a ``ova`` archive if you want to share it.
+In practice, you just clone an existing VM. As an VM instance is local to a VirtualBox installation (some metadata gets associated with the VM), you need to export/import a ``.ova`` archive if you want to share it.
+
+My reference VM uses ``monkey``/``_monkey`` as the main user. You can connect using ``SSH`` and become ``root`` through ``sudo``.
 
 Network
 -------
@@ -83,7 +85,7 @@ Host verity.w3.org
 The trick with Puppet is to work on the Host machine...
 
 ```bash
-# this is on the Host!
+# this is on the Host
 $ mkdir verity && cd verity
 $ rsync -avz root@verity.w3.org:/etc/puppet/modules/* verity-modules
 $ git clone bertails@verity.w3.org:/u/puppet
@@ -93,15 +95,17 @@ $ cd puppet/ && git checkout master
 ... and to mount the directory on the Guest
 
 ```bash
-# and that's on the Host
-$ grep modulepath /etc/puppet/puppet.conf # @@@
+# and that's on the Guest
+$ grep modulepath /etc/puppet/puppet.conf
 modulepath=$confdir/modules:/usr/share/puppet/modules:/home/monkey/puppet/modules:/home/monkey/verity-modules
 $ grep fuse /etc/fstab
-sshfs#betehess@tightlips.w3.org:/home/betehess/verity/puppet /home/monkey/puppet fuse users,exec,_netdev,idmap=user 0 0
-sshfs#betehess@tightlips.w3.org:/home/betehess/verity/verity-modules /home/monkey/verity-modules fuse users,exec,_netdev,idmap=user 0 0
+sshfs#betehess@10.0.2.2:verity/puppet /home/monkey/puppet fuse users,exec,_netdev,allow_root,idmap=user 0 0
+sshfs#betehess@10.0.2.2:verity/verity-modules /home/monkey/verity-modules fuse users,exec,_netdev,allow_root,idmap=user 0 0
 $ grep mount ~/.bashrc
 mount puppet 2> /dev/null && mount verity-modules
 ```
+
+Note: ``10.0.2.2`` in VirtualBox is always the IP address of the Host.
 
 other
 =====
