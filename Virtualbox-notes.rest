@@ -106,11 +106,9 @@ mount puppet 2> /dev/null && mount verity-modules
 other
 =====
 
-* if the system remembers the previous MAC address (eg. you cloned the machine)
+* if the system remembers the previous MAC address (eg. you cloned the machine), empty ``/etc/udev/rules.d/70-persistent-net.rules``
 
--> empty /etc/udev/rules.d/70-persistent-net.rules
-
-* to propagate your SSH key to sudo
+* to propagate your SSH key to ``sudo``
 
 ```bash
 $ sudo visudo
