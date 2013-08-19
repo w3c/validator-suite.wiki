@@ -33,6 +33,8 @@ $ grep local /etc/hosts
 How the typical VM is made
 ==========================
 
+It is available at ``root@jay.w3.org:/u/1/systeam/Wheezy.ova``.
+
 In practice, you just clone an existing VM. As an VM instance is local to a VirtualBox installation (some metadata gets associated with the VM), you need to export/import a ``.ova`` archive if you want to share it.
 
 My reference VM uses ``monkey``/``_monkey`` as the main user. You can connect using ``SSH`` and become ``root`` through ``sudo``.
