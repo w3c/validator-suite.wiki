@@ -7,6 +7,6 @@
 * `open issue`: can be used either for tickets under the form of a question or remark or to indicate that the ticket progress is stalled by an open issue. Should be removed if the issue gets resolved by a comment.
 
 ### Modifiers:
-* `high priority` a ticket that should be closed like say... hmm... by the end of the week?
+* `high priority` a critical ticket
 * `medium priority` orients development. Typically the tickets reviewed during a weekly call.
 * `business` used for any non-technical task (comm, legal, ...) or to indicate that a ticket requires a business or legal consideration.
