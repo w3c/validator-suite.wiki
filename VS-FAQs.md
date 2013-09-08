@@ -33,7 +33,7 @@ Some users do not enable Javascript in their browsers. Therefore, to be fully in
 
 ## How can I submit bug reports or send ideas?
 
-W3C Validator Suite current customers should [login][/login] and follow the "Support" link available from the top menu. Other comments and suggestions should be submitted to by email to our [support team](validator-suite-contact@w3.org). All inquiries will be responded to within two business days.
+W3C Validator Suite current customers should [login](/login) and follow the "Support" link available from the top menu. Other comments and suggestions should be submitted to by email to our [support team](validator-suite-contact@w3.org). All inquiries will be responded to within two business days.
 
 ## Do W3C Members enjoy special privileges?
 
