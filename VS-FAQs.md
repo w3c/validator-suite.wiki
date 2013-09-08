@@ -10,9 +10,9 @@ W3C is providing Validator Suite as Software-as-a-Service. It is offered  comple
 
 ## What is the difference between the existing free W3C Markup Validator and this new service?
 
-Validator Suite integrates Web standards conformances tools to make it easy and quick to keep your entire Web site compliant with the latest Web standards.
+Validator Suite integrates Web standards conformance tools to make it easy and quick to keep your entire Web site compliant with the latest Web standards.
 
-W3C will continue to offer its free validator tools, including the [single page Markup Validator](https://validator.w3.org/). This free service only checks one Web page at a time.
+W3C will continue to offer its free validator tools, including the [single page Markup Validator](http://validator.w3.org/). This free service only checks one Web page at a time.
 
 ## When I see the W3C Validator Suite logo/badge, what does it mean?
 
