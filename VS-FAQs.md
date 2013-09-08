@@ -1,8 +1,5 @@
 # W3C Validator Suite FAQs
 
-_New proposed FAQ items based on [issue #194](https://github.com/w3c/validator-suite/issues/194)_
-_First draft, created by Vivien, that integrates Marylin's items partially and tries to shorten them._
-
 ## What is the W3C Validator Suite?
 
 The W3C Validator Suite service checks an entire Web site and evaluates conformance with [W3C open standards](http://www.w3.org/standards/). Validation currently includes HTML5, CSS and Internationalization checking.
@@ -13,9 +10,9 @@ W3C is providing Validator Suite as Software-as-a-Service. It is offered  comple
 
 ## What is the difference between the existing free W3C Markup Validator and this new service?
 
-Validator Suite integrates Web standards conformances tools to make it easy and quick to keep your Web site compliant with the latest Web standards.
+Validator Suite integrates Web standards conformances tools to make it easy and quick to keep your entire Web site compliant with the latest Web standards.
 
-W3C will continue to offer its free validator tools, including the single page Markup Validator. This free service only checks one Web page at a time.
+W3C will continue to offer its free validator tools, including the [single page Markup Validator](https://validator.w3.org/). This free service only checks one Web page at a time.
 
 ## When I see the W3C Validator Suite logo/badge, what does it mean?
 
@@ -27,7 +24,7 @@ Yes, a benefit of [W3C Membership](http://www.w3.org/Consortium/membership) is t
 
 ## What about Accessibility testing?
 
-Currently the W3C Validator Suite does not test for accessibility. Additional conformance checking for accessibility, mobile, etc. is under consideration for the future.
+Currently the W3C Validator Suite does not test for accessibility. Additional conformance checking for accessibility, mobile, etc. is under consideration for the near future.
 
 ## How long will it take to validate my Web site?
 
