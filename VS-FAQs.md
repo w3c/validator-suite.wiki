@@ -33,11 +33,11 @@ Some users do not enable Javascript in their browsers. Therefore, to be fully in
 
 ## How can I submit bug reports or send ideas?
 
-Issues and questions should be submitted to by email to our [customers support mailing list](validator-contact-vsuite@w3.org). All inquiries will be responded to within two business days.
+W3C Validator Suite current customers should [login][/login] and follow the "Support" link available from the top menu. Other comments and suggestions should be submitted to by email to our [support team](validator-suite-contact@w3.org). All inquiries will be responded to within two business days.
 
 ## Do W3C Members enjoy special privileges?
 
-Yes, a benefit of [W3C Membership](http://www.w3.org/Consortium/membership) is that Members do receive a Validator Suite service discount. Please [contact our sales team](validator-contact-vsuite@w3.org) directly instead of using the online payment platform.
+Yes, a benefit of [W3C Membership](http://www.w3.org/Consortium/membership) is that Members do receive a Validator Suite service discount. Please [contact our sales team](validator-suite-contact@w3.org) directly instead of using the online payment platform.
 
 ## When I see the W3C Validator Suite logo/badge, what does it mean?
 
