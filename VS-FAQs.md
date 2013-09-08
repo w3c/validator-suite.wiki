@@ -7,7 +7,7 @@ _First draft, created by Vivien, that integrates Marylin's items partially and t
 
 The W3C Validator Suite service checks an entire Web site and evaluates conformance with [W3C open standards](http://www.w3.org/standards/). This currently includes HTML5, CSS validation and Internationalization checking.
 
-The W3C Validator Suite is a Software-as-a-Service for public-facing Web sites. It is offered either as a [one-time transaction or as a monthly subscription plan](https://validator-suite.w3.org/pricing).
+The W3C Validator Suite is a Software-as-a-Service for public-facing Web sites. It is offered as a [One-Time service](https://validator-suite.w3.org/pricing).
 
 ## What is the difference between the existing free W3C Validators and this new service?
 
