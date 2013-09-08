@@ -5,15 +5,21 @@ _First draft, created by Vivien, that integrates Marylin's items partially and t
 
 ## What is the W3C Validator Suite?
 
-The W3C Validator Suite service checks an entire Web site and evaluates conformance with [W3C open standards](http://www.w3.org/standards/). This currently includes HTML5, CSS validation and Internationalization checking.
+The W3C Validator Suite service checks an entire Web site and evaluates conformance with [W3C open standards](http://www.w3.org/standards/). Validation currently includes HTML5, CSS and Internationalization checking.
 
-The W3C Validator Suite is a Software-as-a-Service for public-facing Web sites. It is offered as a [One-Time service](https://validator-suite.w3.org/pricing).
+## How can I use Validator Suite service?
 
-## What is the difference between the existing free W3C Validators and this new service?
+W3C is providing Validator Suite as Software-as-a-Service. It is offered  completely online as a [One-Time service](https://validator-suite.w3.org/pricing).
 
-W3C Validator Suite integrates those various validators and run them on all public pages on a Web site in a way that makes it easier than ever to keep your Web site compliant with the latest Web standards.
+## What is the difference between the existing free W3C Markup Validator and this new service?
 
-W3C will continue to offer its free validator tools, including the HTML Validator, with the limit that this free service only checks one Web page at a time.
+Validator Suite integrates Web standards conformances tools to make it easy and quick to keep your Web site compliant with the latest Web standards.
+
+W3C will continue to offer its free validator tools, including the single page Markup Validator. This free service only checks one Web page at a time.
+
+## Do W3C Members enjoy special privileges?
+
+Yes, a benefit of [W3C Membership](http://www.w3.org/Consortium/membership) is that Members do receive a Validator Suite service discount. Please [contact our sales team](validator-suite-contact@w3.org) directly instead of using the online payment platform.
 
 ## How long will it take to validate my Web site?
 
@@ -31,14 +37,6 @@ No. Sites must be publicly accessible to be validated.
 
 Some users do not enable Javascript in their browsers. Therefore, to be fully interoperable your Web site should not depend on navigation links inside the Javascript. W3C Validator Suite will not process the Javascript; it will only follow the links that are specified in the HTML markup. If the Javascript modifies the HTML, W3C Validator Suite will only check the original, unmodifed HTML. Aside from this, Javascript in your site should not impact the W3C Validator Suite report.
 
-## How can I submit bug reports or send ideas?
-
-W3C Validator Suite current customers should [login](/login) and follow the "Support" link available from the top menu. Other comments and suggestions should be submitted to by email to our [support team](validator-suite-contact@w3.org). All inquiries will be responded to within two business days.
-
-## Do W3C Members enjoy special privileges?
-
-Yes, a benefit of [W3C Membership](http://www.w3.org/Consortium/membership) is that Members do receive a Validator Suite service discount. Please [contact our sales team](validator-suite-contact@w3.org) directly instead of using the online payment platform.
-
 ## When I see the W3C Validator Suite logo/badge, what does it mean?
 
 The brand logo -- 5 check marks of success for validity, accessibility, compatibility, optimization, efficiency -- refers in a broad sense to the W3C Validator Suite and may be used to promote it. There are no implications of usage or validity.
@@ -52,3 +50,7 @@ No.
 ## Is there an API?
 
 Currently the W3C Validator Suite is only available as Software-as-a-Service from https://validator-suite.w3.org/. We are hoping to offer an API in the future which will make it possible to integrate with Content Management Systems (CMS) or an existing Quality assurance (QA) process.
+
+## How can I submit bug reports or send ideas?
+
+W3C Validator Suite current customers should [login](/login) and follow the "Support" link available from the top menu. Other comments and suggestions should be submitted to by email to our [support team](validator-suite-contact@w3.org).
