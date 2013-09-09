@@ -1,8 +1,17 @@
-* [how do deal with Snapshot and Production instances](wiki/sysadmin)
-* [markup validator](wiki/markup-validator)
+# Project Team organization
+* [Label conventions for github issues](wiki/Label-conventions)
+* __TODO__ Roadmap (Next steps...)
+* Mailing list: team-vs@w3.org
+
+# Technical
+* [How do deal with Snapshot and Production instances](wiki/sysadmin)
+* [Markup Validator](wiki/markup-validator)
 * [i18n checker](wiki/i18n-checker)
-* [random and tips](wiki/misc)
+* [Random and tips](wiki/misc)
 * [Graphite server](wiki/graphite)
-* [notes](wiki/notes)
-* [labels](wiki/Label-conventions)
+* [Notes](wiki/notes)
 * [VirtualBox notes](wiki/Virtualbox-notes)
+
+# Business
+* __TODO__ Document business and communication ideas (testimonials, promotion...)
+* [W3C Comm Team wiki page for Validato Suite](https://www.w3.org/2008/pr-firm/wiki/ValidatorSuite)
