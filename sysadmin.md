@@ -83,10 +83,8 @@ git pull
 
 ## stage the project
 
-/!\ build javascripts before staging
-
 ```bash
-../Play20/play clean compile 'run-main org.w3.vs.Main build-js' stage
+../Play20/play clean compile stage
 ```
 
 ## start Validator Suite
