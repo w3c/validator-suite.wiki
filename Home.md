@@ -14,6 +14,7 @@
 * [Graphite server](wiki/graphite)
 * [Notes](wiki/notes)
 * [VirtualBox notes](wiki/Virtualbox-notes)
+* [Auto-generated scaladoc](https://atkins.w3.org/validator-suite/scaladoc/) __TODO__ Needs improvements see [#143](https://github.com/w3c/validator-suite/issues/143).
 
 # Business
 * __TODO__ Document business and communication ideas (testimonials, promotion...)
