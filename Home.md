@@ -1,7 +1,10 @@
-# Project Team organization
-* [Label conventions for github issues](wiki/Label-conventions)
+# VS Team organization
+* [Label conventions for GitHub issues](wiki/Label-conventions)
 * __TODO__ Roadmap (Next steps...)
-* Mailing list: team-vs@w3.org
+* Mailing lists:
+ * team-vs@w3.org (VS Team internal list)
+ * validator-suite-contact@w3.org (VS Contact list)
+ * validator-suite-customers@w3.org (VS Customers Support list)
 
 # Technical
 * [How do deal with Snapshot and Production instances](wiki/sysadmin)
