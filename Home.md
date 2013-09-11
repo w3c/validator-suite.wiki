@@ -5,6 +5,9 @@
 * Marketing & Sales: Bernard (10%), Marilyn (10%)
 * Systems: Vivien (10%)
 
+## VS Advisors
+* Advisors: Ralph, Ted
+
 ## Organization
 * [Label conventions for GitHub issues](wiki/Label-conventions)
 * __TODO__ Roadmap (Next steps...)
