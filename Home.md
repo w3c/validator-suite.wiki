@@ -1,4 +1,11 @@
 # VS Team organization
+## VS Team
+* Product Manager: Jérôme (15%)
+* Technical Lead: Thomas (100%)
+* Marketing & Sales: Bernard (10%), Marilyn (10%)
+* Systems: Vivien (10%)
+
+## Organization
 * [Label conventions for GitHub issues](wiki/Label-conventions)
 * __TODO__ Roadmap (Next steps...)
 * Mailing lists:
