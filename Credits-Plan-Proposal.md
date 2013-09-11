@@ -5,7 +5,7 @@ Proposed prices and names for the "Credits plan" offer:
 * 2000 pages /270 EUR (0.15)
 * 5000 pages /500 EUR (0.10)
 
-When this new plan will be released the price of the __One Tiny Tiny__ plan will be reduced to 30 EUR (and 200 pages).
+When this new plan will be released the price of the __One Time Tiny__ plan will be reduced to 30 EUR (and 200 pages).
 
 # Credits counter and expiration
 * Credits counter per user credits would have an expiration date of 3 months.
