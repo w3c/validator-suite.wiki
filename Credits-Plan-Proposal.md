@@ -1,13 +1,18 @@
+# Pricing
 Proposed prices and names for the "Credits plan" offer:
-
 *  250 pages / 50 EUR (0.20 EUR per page)
 *  500 pages / 90 EUR (0.18)
 * 2000 pages /270 EUR (0.15)
 * 5000 pages /500 EUR (0.10)
 
-When this new plan is released the price of the __One Tiny Tiny__ plan will be reduced to 30 Eur (and 200 pages).
+When this new plan will be released the price of the __One Tiny Tiny__ plan will be reduced to 30 Eur (and 200 pages).
 
-Credits counter per user credits would have an expiration date of 3 months.
-Each time the user adds additional credits the new expiration date is day of purchase + 3 months
-User needs to be informed of his remiang credits when he logs in and from his user profile
-Before credits expiration the user will have to be informed by email of this expiration and the date.
+# Credits counter and expiration
+* Credits counter per user credits would have an expiration date of 3 months.
+* Each time the user adds additional credits the new expiration date is day of purchase + 3 months
+* User needs to be informed of his remiang credits when he logs in and from his user profile.
+* Before credits expiration the user will have to be informed by email of this expiration and the date.
+
+# One Time service impact
+* One Time service will not require registration
+* A One Time job will not be tied to a user anymore
