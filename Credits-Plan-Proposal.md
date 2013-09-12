@@ -2,11 +2,11 @@
 
 **!! STATUS: WORK IN PROGRESS. This is proposal is a draft currently in discussion within the VS Team !!**
 
-_This relates to [issue #204](https://github.com/w3c/validator-suite/issues/204)._
+_This relates to [issue #239 "Document the Credits plan idea"](https://github.com/w3c/validator-suite/issues/239)._
 
 The Credits plan proposal is an addition to the [existing __One Time__ service plan](https://validator-suite.w3.org/pricing).
 
-Once the VS Team will be happy with a first version. We will ask for a broader feedback on this proposal before implementing it.
+Once the VS Team will be happy with a first version. We will seek for a broader feedback on this proposal before implementing it.
 
 # Pricing
 Proposed prices and names for the "Credits plan" offer:
