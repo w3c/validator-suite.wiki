@@ -29,3 +29,4 @@ When this new plan will be released the price of the __One Time Tiny__ plan will
 
 # Other
 * How to set the number of max pages for the job? Ask the user to set the number of pages to validate (choice between 1 and the current credits counter amount. + link to buy more credits)
+* Idea: credits can be used to implement a demo. New users could be given a small amount of credits, e.g. 50, as well as older beta users.
