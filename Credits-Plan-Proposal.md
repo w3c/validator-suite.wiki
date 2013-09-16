@@ -7,28 +7,32 @@ _This relates to [issue #239 "Document the Credits plan idea"](https://github.co
 The Credits plan proposal is an addition to the [existing __One Time__ service plan](https://validator-suite.w3.org/pricing).
 
 # Credits counter and expiration date
+
 * Credits (Page Credits) have an expiration date of 3 months after purchase.
 * Each time the user purchase additional credits, the Credits counter is incremented and the new expiration date is day of purchase + 3 months
 * User is informed of his remaining credits and the expiration date when he logs in and from his user profile.
 * Before expiration date the user will be informed by email of this deadline.
 
 # Pricing
-Proposed names and prices for the "Credits plan":
-* tiny:   250 pages / 50 EUR (i.e. 0.20 EUR per page)
-* small:  500 pages / 90 EUR (i.e. 0.18 EUR per page)
-* medium: 2000 pages / 270 EUR (i.e. 0.15 EUR per page)
-* large:  5000 pages / 500 EUR (i.e. 0.10 EUR per page)
+
+Proposed prices for the "Credits plan":
+*  250 pages /  50 EUR (i.e. 0.20 EUR per page)
+*  500 pages /  90 EUR (i.e. 0.18 EUR per page)
+* 2000 pages / 270 EUR (i.e. 0.15 EUR per page)
+* 5000 pages / 500 EUR (i.e. 0.10 EUR per page)
 
 # Job continuation
+
 * The number of pages for the job is provided by the user (between 1 and the current Credits counter)
 * If the limit provided by the user is reached, proposing to continue the work for N additional pages or stop working.
 * If the limit is reached at the end of Credits, offer to purchase and continue the job or stop working.
 
 # Other
+
 * Credits plan can be used to implement a demo / special affer. New users could be given a small amount of credits for free, e.g. 50 or less, as well as older beta users. The "Try it" button could become a "Try it for free".
 
 # One Time service impact
+
 * One Time service will not require registration
 * A One Time job will not be tied to a user anymore
-
 * When this new plan will be released the price of the __One Time Tiny__ plan could be reduced to 30 EUR (and 200 pages).
