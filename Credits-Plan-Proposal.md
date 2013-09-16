@@ -30,5 +30,5 @@ Proposed names and prices for the "Credits plan":
 # One Time service impact
 * One Time service will not require registration
 * A One Time job will not be tied to a user anymore
-*
+
 * When this new plan will be released the price of the __One Time Tiny__ plan could be reduced to 30 EUR (and 200 pages).
