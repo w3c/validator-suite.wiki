@@ -8,25 +8,29 @@ The Credits plan proposal is an addition to the [existing __One Time__ service p
 
 Once the VS Team will be happy with a first version. We will seek for a broader feedback on this proposal before implementing it.
 
-# Pricing
-Proposed prices and names for the "Credits plan" offer:
-*  250 pages / 50 EUR (0.20 EUR per page)
-*  500 pages / 90 EUR (0.18)
-* 2000 pages /270 EUR (0.15)
-* 5000 pages /500 EUR (0.10)
-
-When this new plan will be released the price of the __One Time Tiny__ plan will be reduced to 30 EUR (and 200 pages).
-
 # Credits counter and expiration date
-* Credits counter per user credits would have an expiration date of 3 months.
+* Credits have an expiration date of 3 months after purchase.
 * Each time the user adds additional credits the new expiration date is day of purchase + 3 months
 * User needs to be informed of his remaining credits and the expiration date when he logs in and from his user profile.
 * Before expiration date the user will have to be informed by email of this deadline.
+
+# Pricing
+Proposed prices and names for the "Credits plan" offer:
+*  250 pages / 50 EUR (i.e. 0.20 EUR per page)
+*  500 pages / 90 EUR (i.e. 0.18 EUR per page)
+* 2000 pages /270 EUR (i.e. 0.15 EUR per page)
+* 5000 pages /500 EUR (i.e. 0.10 EUR per page)
+
+When this new plan will be released the price of the __One Time Tiny__ plan will be reduced to 30 EUR (and 200 pages).
 
 # One Time service impact
 * One Time service will not require registration
 * A One Time job will not be tied to a user anymore
 
+# Job continuation
+* The number of pages for the job is provided by the user (between 1 and the current credits counter amount)
+* If the limit provided by the user is reached, proposing to continue the work for N additional pages or stop working.
+* If the limit is reached at the end of credits, offer to purchase and continue the job or stop working.
+
 # Other
-* How to set the number of max pages for the job? Ask the user to set the number of pages to validate (choice between 1 and the current credits counter amount. + link to buy more credits)
-* Idea: credits can be used to implement a demo. New users could be given a small amount of credits, e.g. 50 or less, as well as older beta users. The "Try it" button becomes understandable.
+* Credits plan can be used to implement a demo. New users could be given a small amount of credits, e.g. 50 or less, as well as older beta users. The "Try it" button becomes a "Try it for free".
