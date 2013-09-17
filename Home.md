@@ -17,7 +17,7 @@
  * validator-suite-customers@w3.org (VS Customers Support list)
 
 # Technical
-* [How do deal with Snapshot and Production instances](wiki/sysadmin)
+* [How to deal with Snapshot and Production instances](wiki/sysadmin)
 * [Markup Validator](wiki/markup-validator)
 * [i18n checker](wiki/i18n-checker)
 * [Random and tips](wiki/misc)
@@ -28,4 +28,4 @@
 
 # Business
 * __TODO__ Document business and communication ideas (testimonials, promotion...)
-* [W3C Comm Team wiki page for Validato Suite](https://www.w3.org/2008/pr-firm/wiki/ValidatorSuite)
+* [W3C Comm Team wiki page for Validator Suite](https://www.w3.org/2008/pr-firm/wiki/ValidatorSuite)
