@@ -17,6 +17,7 @@
  * validator-suite-customers@w3.org (VS Customers Support list)
 
 # Technical
+* [Administration](wiki/Administration)
 * [How to deal with Snapshot and Production instances](wiki/sysadmin)
 * [Markup Validator](wiki/markup-validator)
 * [i18n checker](wiki/i18n-checker)
