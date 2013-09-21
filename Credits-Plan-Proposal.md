@@ -1,4 +1,3 @@
-
 ** STATUS: WORK IN PROGRESS. This is proposal is a draft currently in discussion *within* the VS Team **
 
 _This relates to [issue #239 "Document the Credits plan idea"](https://github.com/w3c/validator-suite/issues/239)._
@@ -7,51 +6,22 @@ The Credits plan proposal is an addition to the [existing __One Time__ service p
 
 #Background
 
-* Former Subscription Plan: monthly subscription to validate a maximum of 'x' unique pages (unique URIs) for the duration of the subsciption (at least 3 months).
-
+* Former Subscription Plan: monthly subscription to validate a maximum of 'x' unique pages (unique URIs) for the duration of the subscription (at least 3 months).
 * Since Nov 2012, 46 potential customers requested more information. All received an answer. No one purchased.
-
 * Examples of typical requests:
-
-** We would like to validate all the websites produced before launching
-and we would like to test this every 6 months for launched websites
-
-"a monthly subcription don't suit"
-
+** We would like to validate all the websites produced before launching and we would like to test this every 6 months for launched websites
+_a monthly subcription don't suit_
 ** Can we order your product per 1 month to try it?
-
-"3 months mini"
-   
-** Is the possibility to carry forward the unused pages credit to next
-month as it is unlikely for us to have 5k pages to be checked all the
-time.  Also, once the reports have been generated, how long will they
-be keep for records? And would that be possible to create project
-within the console and set up a crawl limit to the web site analysed
-so to not consume all the credit just for one site?
-
-"pure credits plan"
-
-** Does the one time one job for $40 allow you to scan the site more than
-once i.e. Scan it first to obtain the errors and then once fixed scan
-it again to check they have been fixed?
-
-"no"
-
-** USPTO has ~650,000 web pages; however, we'd likely want to be able to
-focus the validation suite report on selected areas of our site rather
-than all of it.  And I would expect our use to be very cyclical: test
-an area of the site, adjust, test, adjust and then concentrate on
-other task before picking up validation testing again.
-
-"too cyclic for subscription"
-
-** I would imagine at the "Up to 1000" pages and the way I read it is
-that we can re validate and then make amendments to the offending code
-as many times as we need to, on those "Up to 1000 pages", is that
-correct?
-
-** So we simplify the former subscription plan with a much more simple
-"credits plan" providing flexibility and freedom for the user.
+_3 months mini_
+   ** Is the possibility to carry forward the unused pages credit to next month as it is unlikely for us to have 5k pages to be checked all the time.  Also, once the reports have been generated, how long will they
+be keep for records? And would that be possible to create project within the console and set up a crawl limit to the web site analysed so to not consume all the credit just for one site?
+_pure credits plan_
+** Does the one time one job for $40 allow you to scan the site more than once i.e. Scan it first to obtain the errors and then once fixed scan it again to check they have been fixed?
+_no_
+** USPTO has ~650,000 web pages; however, we'd likely want to be able to focus the validation suite report on selected areas of our site rather than all of it.  And I would expect our use to be very cyclical: test an area of the site, adjust, test, adjust and then concentrate on other task before picking up validation testing again.
+_too cyclic for subscription_
+** I would imagine at the "Up to 1000" pages and the way I read it is that we can re validate and then make amendments to the offending code as many times as we need to, on those "Up to 1000 pages", is that correct?
+* So we simplify the former subscription plan with a much more simple "credits plan" providing flexibility and freedom for the user.
 
 # Credits counter and expiration date
 
