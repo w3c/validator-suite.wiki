@@ -33,7 +33,7 @@ I would imagine at the "Up to 1000" pages and the way I read it is that we can r
 
 ***
 
-* The proposed "Credits plan" is a simplification of the former "Subscription plan" providing flexibility and freedom: a user purchase X Page Credits, to use at his discretion, for one or more sites, but in a time limit (for legal reasons); for each page validation , the Page credits counter is decremented.
+* The proposed "Credits plan" is a simplification of the former "Subscription plan" providing flexibility and freedom: a user purchases X Page Credits, to use at his discretion, for one or more sites, but in a time limit (for legal reasons); for each page validation , the Page credits counter is decremented.
 
 # User profile, credits counter and expiration date
 
@@ -59,7 +59,7 @@ Proposed prices for the "Credits plan":
 
 # Other
 
-* Credits plan can be used to implement a demo / special offer. New users could be given a small amount of credits for free, e.g. 25, as well as older beta users. The "Try it" button could become a "Try it for free".
+* Credits plan can be used to implement a demo / special offer. New users could be given a small amount of credits for free, e.g. 50 or less, as well as older beta users. The "Try it" button could become a "Try it for free".
 
 # One Time service impact
 
