@@ -33,7 +33,7 @@ I would imagine at the "Up to 1000" pages and the way I read it is that we can r
 
 ***
 
-* The proposed "Credits plan" is a simplification of the former "Subscription plan" providing flexibility and freedom: a user purchase X Page Credits, to use at his discretion, for one or more sites, but in a time limit (for legal reasons); for each page validation , the Page credits are decremented.
+* The proposed "Credits plan" is a simplification of the former "Subscription plan" providing flexibility and freedom: a user purchase X Page Credits, to use at his discretion, for one or more sites, but in a time limit (for legal reasons); for each page validation , the Page credits counter is decremented.
 
 # User profile, credits counter and expiration date
 
