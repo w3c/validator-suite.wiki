@@ -6,7 +6,7 @@ The "Credits plan" proposal is an addition to the [existing __One Time__ service
 
 #Background
 
-* The former "Subscription plan": monthly subscription to validate a maximum of 'x' unique pages (unique URIs) for the duration of the subscription (at least 3 months).
+* The former "Subscription plan": monthly subscription to validate a maximum of X unique pages (unique URIs) for the duration of the subscription (at least 3 months).
 * Since Nov 2012, 46 potential customers requested more information. All received an answer. No one purchased.
 * Examples of typical requests:
 
@@ -33,11 +33,11 @@ I would imagine at the "Up to 1000" pages and the way I read it is that we can r
 
 ***
 
-* The proposed "Credits plan" is a simplification of the former "Subscription plan" providing flexibility and freedom for the user.
+* The proposed "Credits plan" is a simplification of the former "Subscription plan" providing flexibility and freedom: a user purchase X Page Credits, to use at his discretion, for one or more sites, but in a time limit (for legal reasons); for each page validation , the Page credits are decremented.
 
 # User profile, credits counter and expiration date
 
-* A profile is created  for each registered user (name, email, opt-in, Page credits, exp date))
+* A profile is created  for each registered user (name, email, opt-in, Page credits, exp date)
 * All credits (Page Credits) have an expiration date (3 months after purchase?).
 * For each purchase of additional credits, the Credits counter is incremented and the new expiration date = day of purchase + 3 months
 * User is informed of his remaining credits and the expiration date when he logs in and from his profile.
