@@ -32,8 +32,11 @@ USPTO has ~650,000 web pages; however, we'd likely want to be able to focus the 
 I would imagine at the "Up to 1000" pages and the way I read it is that we can re validate and then make amendments to the offending code as many times as we need to, on those "Up to 1000 pages", is that correct?
 
 ***
+# "Credits Plan" & Timing
 
-* The proposed "Credits plan" is a simplification of the former "Subscription plan" providing flexibility and freedom: a user purchases X Page Credits, to use at his discretion, for one or more sites, but in a time limit (for legal reasons); for each page validation , the Page credits counter is decremented.
+* The proposed "Credits plan" is a simplification of the former "Subscription plan" providing flexibility and freedom: a user purchases X Page Credits, to use at his/her discretion, for one or more sites, but within a time limit (for legal reasons); for each page validation , the Page credits counter is decremented
+
+* The proposed "Credits plan" can be shipped October 7th (using the current resources)
 
 # User profile, credits counter and expiration date
 
@@ -47,9 +50,9 @@ I would imagine at the "Up to 1000" pages and the way I read it is that we can r
 
 Proposed prices for the "Credits plan":
 *  250 pages /  50 EUR (i.e. 0.20 EUR per page)
-*  500 pages /  90 EUR (i.e. 0.18 EUR per page)
-* 2000 pages / 270 EUR (i.e. 0.15 EUR per page)
-* 5000 pages / 500 EUR (i.e. 0.10 EUR per page)
+*  500 pages /  75 EUR (i.e. 0.15 EUR per page)
+* 2000 pages / 180 EUR (i.e. 0.09 EUR per page)
+* 5000 pages / 250 EUR (i.e. 0.05 EUR per page)
 
 # Job continuation
 
