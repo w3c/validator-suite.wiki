@@ -15,7 +15,9 @@ We collect the e-mail addresses of those who communicate with us via e-mail, agg
 
 * When you register for W3C Validator Suite we ask for information such as your name, email address.
 * Our payment partner [FastSpring](http://www.fastspring.com) will also collect personal data from you. For data collection of FastSpring [their privacy policy](http://www.fastspring.com/privacy.php) applies. W3C will have access to this data and may add it to your account for a more convenient user experience.
+* When browsing the W3C Validator Suite site, we will collect normal log files and click-stream information. We will not share this data with other entities. The data is used for normal site analytics. We use our own in house analytics tools and do not share log or click-stream data with third parties.
 * W3C uses collected information for the following general purposes: products and services provision, billing, identification and authentication, services improvement, contact, and research.
+* W3C has four [hosts](http://www.w3.org/Consortium/facts#org). You agree that "W3C Staff" of all four hosts may have access to the information. 
 
 # Cookies
 
@@ -29,9 +31,9 @@ W3C might use third party vendors and hosting partners to provide the necessary 
 
 # Disclosure
 
-W3C may disclose personally identifiable information under special circumstances, such as _**@@@**_ to comply with subpoenas _**@@@**_ or when your actions violate the Terms of Service.
+W3C may disclose personally identifiable information under special circumstances, such as _**@@@**_ to comply with subpoenas _**@@@**_ or when your actions violate the [Terms of Service](https://validator-suite.w3.org/policies/terms).
 
-# EU and _**@@@**_ Swiss Safe Harbor _**@@@**_
+# EU and Swiss _**@@@**_ Safe Harbor _**@@@**_
 
 _**@@@**_ If you choose to provide GitHub with your information, you consent to the transfer and storage of that information on our servers located in the United States.
 
