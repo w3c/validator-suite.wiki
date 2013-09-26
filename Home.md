@@ -9,7 +9,7 @@
 * Advisors: Ralph, Ted
 
 ## Organization
-* [Label conventions for GitHub issues](wiki/Label-conventions)
+* [[Label conventions for GitHub issues|Label-conventions]]
 * __TODO__ Roadmap (Next steps...)
 * Mailing lists:
  * team-vs@w3.org (VS Team internal list)
@@ -17,17 +17,17 @@
  * validator-suite-customers@w3.org (VS Customers Support list)
 
 # Technical
-* [Administration](wiki/Administration)
-* [How to deal with Snapshot and Production instances](wiki/sysadmin)
-* [Markup Validator](wiki/markup-validator)
-* [i18n checker](wiki/i18n-checker)
-* [Random and tips](wiki/misc)
-* [Graphite server](wiki/graphite)
-* [Notes](wiki/notes)
-* [VirtualBox notes](wiki/Virtualbox-notes)
+* [[Administration|Administration]]
+* [[How to deal with Snapshot and Production instances|sysadmin]]
+* [[Markup Validator|markup-validator]]
+* [[i18n checker|i18n-checker]]
+* [[Random and tips|misc]]
+* [[Graphite server|graphite]]
+* [[Notes|notes]]
+* [[VirtualBox notes|Virtualbox-notes]]
 * [Auto-generated scaladoc](https://atkins.w3.org/validator-suite/scaladoc/) __TODO__ Needs improvements see [#143](https://github.com/w3c/validator-suite/issues/143).
 
 # Business
 * __TODO__ Document business and communication ideas (testimonials, promotion...)
 * [W3C Comm Team wiki page for Validator Suite](https://www.w3.org/2008/pr-firm/wiki/ValidatorSuite)
-* [Credits Plan proposal](wiki/Credits-Plan-Proposal)
+* [[Credits Plan proposal|Credits-Plan-Proposal]]
