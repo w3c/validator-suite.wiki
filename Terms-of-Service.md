@@ -4,8 +4,22 @@ _This relates to [issue #192 "Integrate the Validator Suite "Terms of Service" p
 
 ***
 
-By using the validator-suite.w3.org web site ("Service") of the World Wide Web Consortium ("W3C"), you are agreeing to be bound by the following terms and conditions ("Terms of Service"). IF YOU ARE ENTERING INTO THIS AGREEMENT ON BEHALF OF A COMPANY OR OTHER LEGAL ENTITY, YOU REPRESENT THAT YOU HAVE THE AUTHORITY TO BIND SUCH ENTITY, ITS AFFILIATES AND ALL USERS WHO ACCESS OUR SERVICES THROUGH YOUR ACCOUNT TO THESE TERMS AND CONDITIONS, IN WHICH CASE THE TERMS "YOU" OR "YOUR" SHALL REFER TO SUCH ENTITY, ITS AFFILIATES AND USERS ASSOCIATED WITH IT. IF YOU DO NOT HAVE SUCH AUTHORITY, OR IF YOU DO NOT AGREE WITH THESE TERMS AND CONDITIONS, YOU MUST NOT ACCEPT THIS AGREEMENT AND MAY NOT USE THE SERVICES.
+By using the validator-suite.w3.org web site ("Service"), you are agreeing to be bound by the following terms and conditions ("Terms of Service") with the GEIE ERCIM acting as a host of the World Wide Web Consortium ("W3C").
 
+    European Economic Interest Grouping (GEIE),
+    European Research Consortium for Informatics and Mathematics (ERCIM)
+    
+    2004 Route des Lucioles - Sophia Antipolis
+    06410 Biot
+    FRANCE
+    Phone: +33 4 92 38 50 10
+    Fax: +33 4 92 38 78 22
+    E-mail: contact@ercim.eu
+    RCS Antibes 388 389 421
+    VAT Number: FR07 388 389 421
+    Manager: Jérôme Chailloux (jerome.chailloux@ercim.eu)
+
+IF YOU ARE ENTERING INTO THIS AGREEMENT ON BEHALF OF A COMPANY OR OTHER LEGAL ENTITY, YOU REPRESENT THAT YOU HAVE THE AUTHORITY TO BIND SUCH ENTITY, ITS AFFILIATES AND ALL USERS WHO ACCESS OUR SERVICES THROUGH YOUR ACCOUNT TO THESE TERMS AND CONDITIONS, IN WHICH CASE THE TERMS "YOU" OR "YOUR" SHALL REFER TO SUCH ENTITY, ITS AFFILIATES AND USERS ASSOCIATED WITH IT. IF YOU DO NOT HAVE SUCH AUTHORITY, OR IF YOU DO NOT AGREE WITH THESE TERMS AND CONDITIONS, YOU MUST NOT ACCEPT THIS AGREEMENT AND MAY NOT USE THE SERVICES.
 
 If W3C makes material changes to these Terms, we will notify you by email or by posting a notice on our site before the changes are effective. Any new features that augment or enhance the current Service, including the release of new tools and resources, shall be subject to the Terms of Service. Continued use of the Service after any such changes shall constitute your consent to such changes. You can review the most current version of the Terms of Service at any time at: https://validator-suite.w3.org/policies/terms
 
@@ -26,10 +40,9 @@ We currently do not offer to Customers an access to the Service via an API (Appl
 
 # C. Payment, Refunds, Upgrading and Downgrading Terms
 
-
 1. The W3C Validator Suite uses fastsping.com "FastSpring", 11 W. Victoria Street, Suite 207A, Santa Barbara, CA 93101, to receive "Your" payment.
 1. FastSpring offers several ways to execute payments. When you pay via FastSpring, FastSpring will also collect personal information to secure the payment. This data is used only for the purpose of fulfilling orders or communicating with customers, partners, or suppliers regarding orders.
-1. Validation can only start once the payment process has completed successfully.
+1. "One Time" service validation can only start once the payment process has completed successfully.
 1. The Service is non-refundable. There will be no upgrade/downgrade refunds, or refunds for credits unused with an open account. In order to treat everyone equally, no exceptions will be made.
 1. All fees are exclusive of all taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes, levies, or duties, excluding only European Union value added tax (EU VAT).
 1. Downgrading your Service may cause the loss of Content, features, or capacity of your Account. W3C does not accept any liability for such loss.
@@ -69,6 +82,6 @@ We currently do not offer to Customers an access to the Service via an API (Appl
 1. If your bandwidth usage significantly exceeds the average bandwidth usage (as determined solely by W3C) of other W3C customers, we reserve the right to immediately disable your account or throttle your file hosting until you can reduce your bandwidth consumption.
 1. W3C does not warrant that (i) the service will meet your specific requirements, (ii) the service will be uninterrupted, timely, secure, or error-free, (iii) the results that may be obtained from the use of the service will be accurate or reliable, (iv) the quality of any products, services, information, or other material purchased or obtained by you through the service will meet your expectations, and (v) any errors in the Service will be corrected.
 1. You expressly understand and agree that W3C shall not be liable for any direct, indirect, incidental, special, consequential or exemplary damages, including but not limited to, damages for loss of profits, goodwill, use, data or other intangible losses (even if W3C has been advised of the possibility of such damages), resulting from: (i) the use or the inability to use the service; (ii) the cost of procurement of substitute goods and services resulting from any goods, data, information or services purchased or obtained or messages received or transactions entered into through or from the service; (iii) unauthorized access to or alteration of your transmissions or data; (iv) statements or conduct of any third party on the service; (v) or any other matter relating to the service.
-1. The failure of W3C to exercise or enforce any right or provision of the Terms of Service shall not constitute a waiver of such right or provision. The Terms of Service constitutes the entire agreement between you and W3C and govern your use of the Service, superseding any prior agreements between you and W3C (including, but not limited to, any prior versions of the Terms of Service). You agree that these Terms of Service and Your use of the Service are governed under California law.
+1. The failure of W3C to exercise or enforce any right or provision of the Terms of Service shall not constitute a waiver of such right or provision. The Terms of Service constitutes the entire agreement between you and W3C and govern your use of the Service, superseding any prior agreements between you and W3C (including, but not limited to, any prior versions of the Terms of Service). You agree that these Terms of Service and Your use of the Service are governed under the laws of France. The place of Trial will be Grasse/France.
 1. Questions about the Terms of Service should be sent to validator-suite-contact@w3.org.
 
