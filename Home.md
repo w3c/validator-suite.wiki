@@ -30,3 +30,4 @@
 # Business
 * __TODO__ Document business and communication ideas (testimonials, promotion...)
 * [W3C Comm Team wiki page for Validator Suite](https://www.w3.org/2008/pr-firm/wiki/ValidatorSuite)
+* [Credits Plan proposal](wiki/Credits-Plan-Proposal)
