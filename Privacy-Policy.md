@@ -14,7 +14,7 @@ We collect the e-mail addresses of those who communicate with us via e-mail, agg
 # Information Gathering and Usage
 
 * When you register for W3C Validator Suite we ask for information such as your name, email address.
-* Our payment partner [FastSpring](http://www.fastspring.com) will also collect personal data from you. For data collection of FastSpring their privacy policy applies. W3C will have access to this data and may add it to your account for a more convenient user experience.
+* Our payment partner [FastSpring](http://www.fastspring.com) will also collect personal data from you. For data collection of FastSpring [their privacy policy](http://www.fastspring.com/privacy.php) applies. W3C will have access to this data and may add it to your account for a more convenient user experience.
 * W3C uses collected information for the following general purposes: products and services provision, billing, identification and authentication, services improvement, contact, and research.
 
 # Cookies
