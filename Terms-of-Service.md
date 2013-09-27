@@ -67,9 +67,17 @@ We currently do not offer to Customers an access to the Service via an API (Appl
 1. You shall defend W3C against any claim, demand, suit or proceeding made or brought against W3C by a third party alleging that Your Content, or Your use of the Service in violation of this Agreement, infringes or misappropriates the intellectual property rights of a third party or violates applicable law, and shall indemnify W3C for any damages finally awarded against, and for reasonable attorney’s fees incurred by, W3C in connection with any such claim, demand, suit or proceeding; provided, that W3C (a) promptly gives You written notice of the claim, demand, suit or proceeding; (b) gives You sole control of the defense and settlement of the claim, demand, suit or proceeding (provided that You may not settle any claim, demand, suit or proceeding unless the settlement unconditionally releases W3C of all liability); and (c) provides to You all reasonable assistance, at Your expense.
 1. The look and feel of the Service is copyright ©2013 W3C. All rights reserved. You may not duplicate, copy, or reuse any portion of the HTML/CSS, Javascript, or visual design elements or concepts without express written permission from W3C.
 
-# G. General Conditions
+# G. Trademarks
 
-1. Your use of the Service is at your sole risk. The service is provided on an "as is" and "as available" basis.
+1. W3C is a registered trademark of the Massachusetts Institute of Technology (MIT). As the European host of W3C, ERCIM has the rights necessary to grant sub-licenses for that trademark limited to the validation results.
+1. "W3C Validator Suite" and [its logos](https://validator-suite.w3.org/logos) are trademarks of MIT. ERCIM has the rights necessary to grant sub-licenses for those trademarks that are limited to the validation results.
+1. Except as provided below, the W3C marks may not be used to indicate any endorsement by W3C, official status with respect to W3C, or any kind of relationship with W3C.
+1. After using the Service to validate your website content you may claim: __"We have used the W3C Validator Suite"__ and display the "W3C Validator Suite badge" on your website as detailed on the [W3C Validator Suite logos page](https://validator-suite.w3.org/logos).
+1. When the above criteria cease to apply, "You" MUST remove the logos. 
+
+# H. General Conditions
+
+1. Your use of the Service is at your sole risk. The Service is provided on an "as is" and "as available" basis.
 1. Support for W3C services is only available in English, via email.
 1. You understand that W3C uses third party vendors and hosting partners to provide the necessary hardware, software, networking, storage, and related technology required to run the Service.
 1. You must not modify, adapt or hack the Service or modify another website so as to falsely imply that it is associated with the Service, W3C, or any other W3C service.
@@ -84,4 +92,3 @@ We currently do not offer to Customers an access to the Service via an API (Appl
 1. You expressly understand and agree that W3C shall not be liable for any direct, indirect, incidental, special, consequential or exemplary damages, including but not limited to, damages for loss of profits, goodwill, use, data or other intangible losses (even if W3C has been advised of the possibility of such damages), resulting from: (i) the use or the inability to use the service; (ii) the cost of procurement of substitute goods and services resulting from any goods, data, information or services purchased or obtained or messages received or transactions entered into through or from the service; (iii) unauthorized access to or alteration of your transmissions or data; (iv) statements or conduct of any third party on the service; (v) or any other matter relating to the service.
 1. The failure of W3C to exercise or enforce any right or provision of the Terms of Service shall not constitute a waiver of such right or provision. The Terms of Service constitutes the entire agreement between you and W3C and govern your use of the Service, superseding any prior agreements between you and W3C (including, but not limited to, any prior versions of the Terms of Service). You agree that these Terms of Service and Your use of the Service are governed under the laws of France. The place of Trial will be Grasse/France.
 1. Questions about the Terms of Service should be sent to validator-suite-contact@w3.org.
-
