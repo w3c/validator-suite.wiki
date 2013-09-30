@@ -35,7 +35,6 @@ I would imagine at the "Up to 1000" pages and the way I read it is that we can r
 # "Credits Plan" & Timing
 
 * The proposed "Credits plan" is a simplification of the former "Subscription plan" providing flexibility and freedom: a user purchases X Page Credits, to use at his/her discretion, for one or more sites, but within a time limit (for legal reasons); for each page validation , the Page credits counter is decremented
-
 * The proposed "Credits plan" can be shipped October 7th (using the current resources)
 
 # User profile, credits counter and expiration date
@@ -49,14 +48,16 @@ I would imagine at the "Up to 1000" pages and the way I read it is that we can r
 # Pricing
 
 Proposed prices for the "Credits plan":
-*  250 pages /  50 EUR (i.e. 0.20 EUR per page)
-*  500 pages /  75 EUR (i.e. 0.15 EUR per page)
-* 2000 pages / 180 EUR (i.e. 0.09 EUR per page)
-* 5000 pages / 250 EUR (i.e. 0.05 EUR per page)
+*   200 pages /  19 EUR (i.e. 0.10 EUR per page)   $27
+*  1000 pages /  49 EUR (i.e. 0.05 EUR per page)   $70
+*  4000 pages /  99 EUR (i.e. 0.025 EUR per page) $140
+* 20000 pages / 199 EUR (i.e. 0.001 EUR per page) $180
 
 # Job continuation
 
 * The number of pages for the job is provided by the user (between 1 and the current Credits counter)
+
+STATUS: idea for a next release
 * If the limit provided by the user is reached, proposing to continue the work for N additional pages or stop working.
 * If the limit is reached at the end of Credits, offer to purchase and continue the job or stop working.
 
