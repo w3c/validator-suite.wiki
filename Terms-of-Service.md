@@ -38,18 +38,21 @@ Violation of any of the terms below will result in the termination of your Accou
 
 We currently do not offer to Customers an access to the Service via an API (Application Program Interface).
 
-# C. Payment, Refunds, Upgrading and Downgrading Terms
+# C. Payment, Refunds
 
 1. The W3C Validator Suite uses fastsping.com "FastSpring", 11 W. Victoria Street, Suite 207A, Santa Barbara, CA 93101, to receive "Your" payment.
 1. FastSpring offers several ways to execute payments. When you pay via FastSpring, FastSpring will also collect personal information to secure the payment. This data is used only for the purpose of fulfilling orders or communicating with customers, partners, or suppliers regarding orders.
 1. "One Time" service validation can only start once the payment process has completed successfully.
-1. The Service is non-refundable. There will be no upgrade/downgrade refunds, or refunds for credits unused with an open account. In order to treat everyone equally, no exceptions will be made.
+1. Newly purchased "Credits" will be added to your Account once the payment process has completed successfully.
+1. Credits have a usage lifetime of 3 months. Purchase of new credits will extend the lifetime of your existing credits.
+1. "One Time" service validation reports are available for 14 days after the purchase.
+1. Validation reports for customers using "Credits" plan are availble @@@.
+1. The Service is non-refundable. There will be no refunds for credits unused with an open account. In order to treat everyone equally, no exceptions will be made.
 1. All fees are exclusive of all taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes, levies, or duties, excluding only European Union value added tax (EU VAT).
-1. Downgrading your Service may cause the loss of Content, features, or capacity of your Account. W3C does not accept any liability for such loss.
 
 # D. Cancellation and Termination
 
-1. You are solely responsible for properly canceling your account. An email or phone request to cancel your account is not considered cancellation. You can cancel your account at any time by clicking on the Account link in the global navigation bar at the top of the screen. The Account screen provides a simple no questions asked cancellation link.
+1. You are solely responsible for properly canceling your account. You can cancel your account at any time by submitting a cancellation request to the Service Support Team (Logged-in users can find the Support link in the global navigation bar at the top of the screen).
 1. All of your Content will be immediately deleted from the Service upon cancellation. This information can not be recovered once your account is cancelled.
 1. If you cancel the Service before before using all your Service credits, your cancellation will take effect immediately and there will be no refunds for unused Service credits.
 1. W3C, in its sole discretion, has the right to suspend or terminate your account and refuse any and all current or future use of the Service, or any other W3C service, for any reason at any time. Such termination of the Service will result in the deactivation or deletion of your Account or your access to your Account, and the forfeiture and relinquishment of all Content in your Account. W3C reserves the right to refuse service to anyone for any reason at any time.
