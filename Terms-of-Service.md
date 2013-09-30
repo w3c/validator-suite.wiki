@@ -42,10 +42,8 @@ We currently do not offer to Customers an access to the Service via an API (Appl
 
 1. The W3C Validator Suite uses fastsping.com "FastSpring", 11 W. Victoria Street, Suite 207A, Santa Barbara, CA 93101, to receive "Your" payment.
 1. FastSpring offers several ways to execute payments. When you pay via FastSpring, FastSpring will also collect personal information to secure the payment. This data is used only for the purpose of fulfilling orders or communicating with customers, partners, or suppliers regarding orders.
-1. "One Time" service validation can only start once the payment process has completed successfully.
 1. Newly purchased "Credits" will be added to your Account once the payment process has completed successfully.
 1. Credits have a usage lifetime of 3 months. Purchase of new credits will extend the lifetime of your existing credits.
-1. "One Time" service validation reports are available for 14 days after the purchase.
 1. Validation reports for customers using "Credits" plan are availble @@@.
 1. The Service is non-refundable. There will be no refunds for credits unused with an open account. In order to treat everyone equally, no exceptions will be made.
 1. All fees are exclusive of all taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes, levies, or duties, excluding only European Union value added tax (EU VAT).
@@ -60,7 +58,7 @@ We currently do not offer to Customers an access to the Service via an API (Appl
 # E. Modifications to the Service and Prices
 
 1. W3C reserves the right at any time and from time to time to modify or discontinue, temporarily or permanently, the Service (or any part thereof) with or without notice.
-1. Prices of all Services, including but not limited to "One Time" and "Credits" plans, are subject to change with or without notice. Such notice may be provided at any time by posting the changes to the Service itself.
+1. Prices of all Services, are subject to change with or without notice. Such notice may be provided at any time by posting the changes to the Service itself.
 1. W3C shall not be liable to you or to any third party for any modification, price change, suspension or discontinuance of the Service.
 
 # F. Copyright and Content Ownership
