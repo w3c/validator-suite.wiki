@@ -47,13 +47,13 @@ I would imagine at the "Up to 1000" pages and the way I read it is that we can r
 
 # Pricing
 
-The proposed prices for the "Credits plan" reflects some internal and external discussions and the comparaison with some competitors (https://sitevalidator.com/ and http://powermapper.com):
-* "tiny"    200 pages /  19€ $27 (i.e. 0.10€ per page)   
-* "small"  1000 pages /  49€ $70 (i.e. 0.05€ per page)
-* "medium" 4000 pages /  99€ $140 (i.e. 0.025€ per page) 
-* "large" 20000 pages / 199€ $280 (i.e. 0.01€ per page)
+The proposed prices for the "Credits plan" reflects some internal and external discussions and the comparaison with some competitors ( https://sitevalidator.com/ and http://powermapper.com ):
+* "tiny":    200 pages,   19€ $27 (i.e. 0.10€ per page)   
+* "small":  1,000 pages,  49€ $70 (i.e. 0.05€ per page)
+* "medium": 4,000 pages,  99€ $140 (i.e. 0.025€ per page) 
+* "large": 20,000 pages, 199€ $280 (i.e. 0.01€ per page)
 
-SiteValidator: 15k/mo 35€, 45k/mo 99€, 90k/mo 199€
+PowerMapper: 15k/mo 35€, 45k/mo 99€, 90k/mo 199€
 
 SiteValidator: 1k/mo $12, 5k/mo $24, 15k/mo $48, 50k/mo $96
 
@@ -61,13 +61,13 @@ SiteValidator: 1k/mo $12, 5k/mo $24, 15k/mo $48, 50k/mo $96
 
 * The number of pages for the job is provided by the user (between 1 and the current Credits counter)
 
-STATUS: idea for a next release:
+_STATUS: idea for a next release:_
 
 * If the limit provided by the user is reached, proposing to continue the work for N additional pages or stop working.
 * If the limit is reached at the end of Credits, offer to purchase and continue the job or stop working.
 
 # Other
 
-* New registrered users could receive some free credits, e.g. 20 free pages, is they select the "opt-in" checkbox. The "Try it" button could become a "Try it for free".
+* New registrered users could receive some free credits, e.g. 20 free pages, is they select the "opt-in" checkbox. The "Try it" button becomes a true "Try it for free".
 * Credits plan can be used to implement a demo / special offer
-* Former "One Time" plan could receive a tiny plan for free.
+* Former "One Time" plan users could receive a "tiny" plan for free.
