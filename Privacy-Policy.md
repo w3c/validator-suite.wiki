@@ -6,6 +6,14 @@ _This relates to [issue #200 "Create a new Validator Suite "Privacy Policy" page
 
 # General Information
 
+Validator Suite is a service for your Web Service. Validator Suite fetches your pages, validates them with various modules (HTML, CSS, Accessibility) and returns result-pages. As this is a paid service, we interact with our customers for delivery of our service and for the payment of those services. To improve the performance of our service, we may cache information for up to @@ days. 
+
+Your validation results are stored in Validator Suite for at least @@ days. (Can they erase earlier?)
+
+Validator Suite collects normal web logs. Those are used to improve the content of our Web pages and the quality of our service, and is not shared with others, except where legally required.
+
+Validator Suite may offer integrated service modules from third parties. They are clearly marked as such and will only be used on Your request. In this case, information is also transferred to this specific service partner. Validator Suite only works with third parties who have a similarly restrictive Privacy Policy than its own. 
+
 We collect the e-mail addresses of those who communicate with us via e-mail, aggregate information on what pages consumers access or visit, and information volunteered by the consumer (such as survey information and/or site registrations). The information we collect is used to improve the content of our Web pages and the quality of our service, and is not shared with or sold to other organizations for commercial purposes, except to provide products or services you've requested, when we have your permission, or under the following circumstances:
 
 * It is necessary to share information in order to investigate, prevent, or take action regarding illegal activities, suspected fraud, situations involving potential threats to the physical safety of any person, violations of Terms of Service, or as otherwise required by law.
