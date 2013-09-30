@@ -2,7 +2,7 @@
 
 _This relates to [issue #239 "Document the Credits plan idea"](https://github.com/w3c/validator-suite/issues/239)._
 
-The "Credits plan" proposal is an upgrade of the [existing __One Time__ service plan](https://validator-suite.w3.org/pricing).
+The "Credits plan" proposal is an upgrade of the [previous __One Time__ service plan](https://validator-suite.w3.org/pricing).
 
 #Background
 
