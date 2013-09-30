@@ -2,7 +2,7 @@
 
 _This relates to [issue #239 "Document the Credits plan idea"](https://github.com/w3c/validator-suite/issues/239)._
 
-The "Credits plan" proposal is an addition to the [existing __One Time__ service plan](https://validator-suite.w3.org/pricing).
+The "Credits plan" proposal is an upgrade of the [existing __One Time__ service plan](https://validator-suite.w3.org/pricing).
 
 #Background
 
@@ -34,7 +34,7 @@ I would imagine at the "Up to 1000" pages and the way I read it is that we can r
 ***
 # "Credits Plan" & Timing
 
-* The proposed "Credits plan" is a simplification of the former "Subscription plan" providing flexibility and freedom: a user purchases X Page Credits, to use at his/her discretion, for one or more sites, but within a time limit (for legal reasons); for each page validation , the Page credits counter is decremented
+* The proposed "Credits plan" is an upgrade of the "One Time plan" and a simplification of the former "Subscription plan" providing flexibility and freedom: a user purchases X Page Credits, to use at his/her discretion, for one or more sites, but within a time limit (for legal reasons); for each page validation , the Page credits counter is decremented
 * The proposed "Credits plan" can be shipped October 7th (using the current resources)
 
 # User profile, credits counter and expiration date
@@ -47,26 +47,27 @@ I would imagine at the "Up to 1000" pages and the way I read it is that we can r
 
 # Pricing
 
-Proposed prices for the "Credits plan":
-*   200 pages /  19 EUR (i.e. 0.10 EUR per page)   $27
-*  1000 pages /  49 EUR (i.e. 0.05 EUR per page)   $70
-*  4000 pages /  99 EUR (i.e. 0.025 EUR per page) $140
-* 20000 pages / 199 EUR (i.e. 0.001 EUR per page) $180
+The proposed prices for the "Credits plan" reflects some internal and external discussions and the comparaison with some competitors (https://sitevalidator.com/ and http://powermapper.com):
+* "tiny"    200 pages /  19€ $27 (i.e. 0.10€ per page)   
+* "small"  1000 pages /  49€ $70 (i.e. 0.05€ per page)
+* "medium" 4000 pages /  99€ $140 (i.e. 0.025€ per page) 
+* "large" 20000 pages / 199€ $280 (i.e. 0.01€ per page)
+
+SiteValidator: 15k/mo 35€, 45k/mo 99€, 90k/mo 199€
+
+SiteValidator: 1k/mo $12, 5k/mo $24, 15k/mo $48, 50k/mo $96
 
 # Job continuation
 
 * The number of pages for the job is provided by the user (between 1 and the current Credits counter)
 
-STATUS: idea for a next release
+STATUS: idea for a next release:
+
 * If the limit provided by the user is reached, proposing to continue the work for N additional pages or stop working.
 * If the limit is reached at the end of Credits, offer to purchase and continue the job or stop working.
 
 # Other
 
-* Credits plan can be used to implement a demo / special offer. New users could be given a small amount of credits for free, e.g. 50 or less, as well as older beta users. The "Try it" button could become a "Try it for free".
-
-# One Time service impact
-
-* One Time service will not require registration
-* A One Time job will not be tied to a user anymore
-* When this new plan will be released the price of the __One Time Tiny__ plan could be reduced to 30 EUR (and 200 pages).
+* New registrered users could receive some free credits, e.g. 20 free pages, is they select the "opt-in" checkbox. The "Try it" button could become a "Try it for free".
+* Credits plan can be used to implement a demo / special offer
+* Former "One Time" plan could receive a tiny plan for free.
