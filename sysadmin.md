@@ -1,4 +1,4 @@
-## valid.w3.org (aka vs-frontend1.w3.org)
+## valid.w3.org (aka vs-frontend.w3.org)
 
 * Virtual server managed by Puppet
 * nginx proxy frontend serving https://validator-suite.w3.org
@@ -7,22 +7,28 @@
 * Takes care of redirecting legacy `https://valid.w3.org` uris
 * Largely based on https://github.com/playframework/Play20/wiki/HTTPServer
 
-## gunter.w3.org (aka vs-frontend2.w3.org)
+## gunter.w3.org (aka vs-frontend-dev.w3.org)
 
 * Virtual server managed by Puppet
 * nginx proxy frontend serving https://validator-suite-dev.w3.org
 * Configuration at `/etc/nginx/nginx.conf` and `/etc/nginx/sites-enabled/validator-suite-dev.w3.org`
 * Similar to `valid.w3.org` but for developments
 
-## hosey.w3.org
+## hosey.w3.org (aka vs-backend.w3.org)
 
-* Physical server managed by Puppet
-* VS backend server that runs the actual VS instances: `PROD` and `SNAPSHOT` and the VS assertors
+* Physical server not yet managed by Puppet (only backups are in the Puppet scope)
+* VS backend server that runs the `PROD` VS instance and assertors
 * Connect as user `validator`
 * Instances are expected to live under the `screen` session named `validator`
 * You need to export your SSH key to pull from the repository (can't do that under `screen`)
 * Not accessible from the outside, web connections are proxied to that server from the frontend servers
 * Runs a nginx server locally for calling the i18n-checker assertor (`/etc/nginx/sites-enabled/i18n-checker`)
+
+## ernst.w3.org (aka vs-backend-dev.w3.org)
+
+* Physical server managed by Puppet
+* VS backend server that runs the `DEV` VS instance and assertors
+* Similar to `hosey.w3.org` but for developments
 
 ### some conventions
 
@@ -48,13 +54,13 @@ If you ever make a mistake (like closing a window), please make sure to follow t
 ## SNAPSHOT instance
 
 * https://validator-suite-dev.w3.org
-* runs on `hosey.w3.org` on port `8080`
+* runs on `vs-backend-dev.w3.org` on port `9000` (Play default HTTP port)
 * uses default `conf/application.conf`
 
 ### update code
 
 ```bash
-ssh -A validator@hosey.w3.org
+ssh -A validator@vs-backend-dev.w3.org
 cd ~/validator-suite-SNAPSHOT
 git pull
 ```
@@ -62,13 +68,13 @@ git pull
 ### run in dev mode
 
 ```bash
-~/play/play -Dhttp.port=8080 -Dconfig.file="conf/application.conf" run
+~/play/play run
 ```
 
 ## production instance
 
 * https://validator-suite.w3.org
-* runs on `hosey.w3.org` on port `12000`
+* runs on `vs-backend.w3.org` on port `12000`
 * uses `conf/prod.conf`
 
 ### update initial data
@@ -82,7 +88,7 @@ After real launch, this should be **deprecated** and replaced with code to updat
 ### update code
 
 ```bash
-ssh -A validator@hosey.w3.org
+ssh -A validator@vs-backend.w3.org
 cd ~/validator-suite-PROD
 git pull
 ```
