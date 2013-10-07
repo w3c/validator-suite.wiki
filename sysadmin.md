@@ -65,6 +65,14 @@ cd ~/validator-suite-SNAPSHOT
 git pull
 ```
 
+### reset database with default data
+
+Resets the whole database and adds the root users.
+
+```bash
+../play/play 'run-main org.w3.vs.Main default'
+```
+
 ### run in dev mode
 
 ```bash
@@ -76,14 +84,6 @@ git pull
 * https://validator-suite.w3.org
 * runs on `vs-backend.w3.org` on port `12000`
 * uses `conf/prod.conf`
-
-### update initial data
-
-After real launch, this should be **deprecated** and replaced with code to update existing data.
-
-```bash
-../play/play -Dconfig.file="conf/prod.conf" 'run-main org.w3.vs.Main'
-```
 
 ### update code
 
