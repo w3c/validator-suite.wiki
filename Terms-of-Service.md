@@ -27,12 +27,11 @@ By using the Validator Suite, You enter into an agreement with
 under the following Terms and Conditions ("Terms of Service"):
 
 ## Definitions
-1. `Service` means the W3C Validator Suite with usual service at https://validator-suite.w3.org/
-2. `You` and  `Your` means the legal entity that sends an HTTP request to W3C Validator Suite 
-
-IF YOU ARE ENTERING INTO THIS AGREEMENT ON BEHALF OF A COMPANY OR OTHER LEGAL ENTITY, YOU REPRESENT THAT YOU HAVE THE AUTHORITY TO BIND SUCH ENTITY, ITS AFFILIATES AND ALL USERS WHO ACCESS OUR SERVICES THROUGH YOUR ACCOUNT TO THESE TERMS AND CONDITIONS, IN WHICH CASE THE TERMS "YOU" OR "YOUR" SHALL REFER TO SUCH ENTITY, ITS AFFILIATES AND USERS ASSOCIATED WITH IT. IF YOU DO NOT HAVE SUCH AUTHORITY, OR IF YOU DO NOT AGREE WITH THESE TERMS AND CONDITIONS, YOU MUST NOT ACCEPT THIS AGREEMENT AND MAY NOT USE THE SERVICES.
-
-If W3C makes material changes to these Terms, we will notify you by email or by posting a notice on our site before the changes are effective. Any new features that augment or enhance the current Service, including the release of new tools and resources, shall be subject to the Terms of Service. Continued use of the Service after any such changes shall constitute your consent to such changes. You can review the most current version of the Terms of Service at any time at: https://validator-suite.w3.org/policies/terms
+1. `_Service_` means the W3C Validator Suite with usual service at https://validator-suite.w3.org/
+2. `_You_` and  `_Your_` means the legal entity that sends an HTTP request to W3C Validator Suite
+3. `_Starting_` URI means the URI that You entered as the starting point for the validation of the W3C Validator Suite.
+4. A `_page_` is a fetched object of type text/html behind a HTTP or HTTPS URI with the same fully qualified domain authority component as given by the Starting URI.
+5. `_web_` site encompasses all HTTP and/or HTTPS resources with the same fully qualified domain authority component as given by the Starting URI that can be crawled from the Starting URI.
 
 Violation of any of the terms below will result in the termination of your Account. While W3C prohibits such conduct and Content on the Service, you understand and agree that W3C cannot be responsible for the Content posted on the Service and you nonetheless may be exposed to such materials. You agree to use the Service at your own risk.
 
