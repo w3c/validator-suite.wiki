@@ -104,5 +104,5 @@ git pull
 Use `ctrl-c` to stop the previous instance, then restart
 
 ```bash
-target/start -Dhttp.port=12000 -Dconfig.file="conf/prod.conf"
+target/start -Dconfig.file="conf/prod.conf"
 ```
