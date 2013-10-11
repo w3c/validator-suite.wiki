@@ -1,13 +1,18 @@
 ** STATUS: WORK IN PROGRESS. This is a draft currently in discussion between the VS Team and Rigo **
+** Version 13-10-11 by rigo **
 
 _This relates to [issue #192 "Integrate the Validator Suite "Terms of Service" page in the product"](https://github.com/w3c/validator-suite/issues/192)._
 
 ***
+# Terms of Service for Validator - Suite
 
-By using the validator-suite.w3.org web site ("Service"), you are agreeing to be bound by the following terms and conditions ("Terms of Service") with the GEIE ERCIM acting as a host of the World Wide Web Consortium ("W3C").
+## Legal entity
+
+By using the validator-suite.w3.org web site ("Service"), You enter into an agreement with 
 
     European Economic Interest Grouping (GEIE),
     European Research Consortium for Informatics and Mathematics (ERCIM)
+    Sort: GEIE ERCIM
     
     2004 Route des Lucioles - Sophia Antipolis
     06410 Biot
@@ -18,6 +23,10 @@ By using the validator-suite.w3.org web site ("Service"), you are agreeing to be
     RCS Antibes 388 389 421
     VAT Number: FR07 388 389 421
     Manager: Jérôme Chailloux (jerome.chailloux@ercim.eu)
+
+under the following Terms and conditions ("Terms of Service"):
+
+## Definitions
 
 IF YOU ARE ENTERING INTO THIS AGREEMENT ON BEHALF OF A COMPANY OR OTHER LEGAL ENTITY, YOU REPRESENT THAT YOU HAVE THE AUTHORITY TO BIND SUCH ENTITY, ITS AFFILIATES AND ALL USERS WHO ACCESS OUR SERVICES THROUGH YOUR ACCOUNT TO THESE TERMS AND CONDITIONS, IN WHICH CASE THE TERMS "YOU" OR "YOUR" SHALL REFER TO SUCH ENTITY, ITS AFFILIATES AND USERS ASSOCIATED WITH IT. IF YOU DO NOT HAVE SUCH AUTHORITY, OR IF YOU DO NOT AGREE WITH THESE TERMS AND CONDITIONS, YOU MUST NOT ACCEPT THIS AGREEMENT AND MAY NOT USE THE SERVICES.
 
