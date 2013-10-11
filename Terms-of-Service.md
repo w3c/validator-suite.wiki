@@ -6,9 +6,11 @@ _This relates to [issue #192 "Integrate the Validator Suite "Terms of Service" p
 ***
 # Terms of Service for Validator - Suite
 
+**By using the Validator Suite, You agree with the following Terms of Service. **
+
 ## A. Legal entity
 
-By using the Validator Suite, You enter into an agreement with 
+The Service is hosted by: 
 
     European Economic Interest Grouping (GEIE),
     European Research Consortium for Informatics and Mathematics (ERCIM)
@@ -23,8 +25,6 @@ By using the Validator Suite, You enter into an agreement with
     RCS Antibes 388 389 421
     VAT Number: FR07 388 389 421
     Manager: Jérôme Chailloux (jerome.chailloux@ercim.eu)
-
-under the following Terms and Conditions ("Terms of Service"):
 
 ## B. Definitions
 1. _Service_ means the W3C Validator Suite with usual service at https://validator-suite.w3.org/ as operated by GEIE ERCIM
@@ -43,6 +43,7 @@ under the following Terms and Conditions ("Terms of Service"):
 1. You must provide _Your_ Name and a valid email address in order to create an account. Information given is used only for payment, the completion of the service and for the purposes specified in the [Privacy Policy](https://github.com/w3c/validator-suite/wiki/Privacy-Policy).
 1. The _Service_ is not responsible for data collection and use by third party services you interact directly with. This includes Payment and third party validation components. 
 1. You are responsible for all Content posted and activity that occurs under your account.
+1. The _Service_ may close and delete _Your_ _Account_ if it remains unused for more than 12 consecutive month
 
 # D. Payment &amp; Credits
 
