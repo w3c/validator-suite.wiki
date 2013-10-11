@@ -8,7 +8,7 @@ _This relates to [issue #192 "Integrate the Validator Suite "Terms of Service" p
 
 ## Legal entity
 
-By using the validator-suite.w3.org web site ("Service"), You enter into an agreement with 
+By using the Validator Suite, You enter into an agreement with 
 
     European Economic Interest Grouping (GEIE),
     European Research Consortium for Informatics and Mathematics (ERCIM)
@@ -24,9 +24,11 @@ By using the validator-suite.w3.org web site ("Service"), You enter into an agre
     VAT Number: FR07 388 389 421
     Manager: Jérôme Chailloux (jerome.chailloux@ercim.eu)
 
-under the following Terms and conditions ("Terms of Service"):
+under the following Terms and Conditions ("Terms of Service"):
 
 ## Definitions
+1. `Service` means the W3C Validator Suite with usual service at https://validator-suite.w3.org/
+2. `You` and  `Your` means the legal entity that sends an HTTP request to W3C Validator Suite 
 
 IF YOU ARE ENTERING INTO THIS AGREEMENT ON BEHALF OF A COMPANY OR OTHER LEGAL ENTITY, YOU REPRESENT THAT YOU HAVE THE AUTHORITY TO BIND SUCH ENTITY, ITS AFFILIATES AND ALL USERS WHO ACCESS OUR SERVICES THROUGH YOUR ACCOUNT TO THESE TERMS AND CONDITIONS, IN WHICH CASE THE TERMS "YOU" OR "YOUR" SHALL REFER TO SUCH ENTITY, ITS AFFILIATES AND USERS ASSOCIATED WITH IT. IF YOU DO NOT HAVE SUCH AUTHORITY, OR IF YOU DO NOT AGREE WITH THESE TERMS AND CONDITIONS, YOU MUST NOT ACCEPT THIS AGREEMENT AND MAY NOT USE THE SERVICES.
 
