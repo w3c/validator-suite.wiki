@@ -33,8 +33,8 @@ under the following Terms and Conditions ("Terms of Service"):
 1. A _page_ is a fetched object of type text/html behind a HTTP or HTTPS URI with the same fully qualified domain authority component as given by the Starting URI.
 1. _web site_ encompasses all HTTP and/or HTTPS resources with the same fully qualified domain authority component as given by the Starting URI that can be crawled from the Starting URI.
 1. _Payment_ means the successful completion of the Partner Payment program for the validation size/class as chosen by You.
-
-Violation of any of the terms below will result in the termination of your Account. While W3C prohibits such conduct and Content on the Service, you understand and agree that W3C cannot be responsible for the Content posted on the Service and you nonetheless may be exposed to such materials. You agree to use the Service at your own risk.
+1. _Credits_ are the amount of page validations that _You_ have in your account.
+1. _Account_ is _Your_ identity registered with the _Service_ that _You_ can access with a login name and a secret only available to _You_ and that can store _Credits_ and trigger validations. 
 
 ## C. Account 
 
@@ -44,22 +44,15 @@ Violation of any of the terms below will result in the termination of your Accou
 1. The _Service_ is not responsible for data collection and use by third party services you interact directly with. This includes Payment and third party validation components. 
 1. You are responsible for all Content posted and activity that occurs under your account.
 
+# D. Payment &amp; Credits
 
-1. You may not use the Service for any illegal or unauthorized purpose. You must not, in the use of the Service, violate any laws in your jurisdiction (including but not limited to copyright or trademark laws).
-
-# B. API Terms
-
-We currently do not offer to Customers an access to the Service via an API (Application Program Interface).
-
-# C. Payment, Refunds
-
-1. The W3C Validator Suite uses fastsping.com "FastSpring", 11 W. Victoria Street, Suite 207A, Santa Barbara, CA 93101, to receive "Your" payment.
-1. FastSpring offers several ways to execute payments. When you pay via FastSpring, FastSpring will also collect personal information to secure the payment. This data is used only for the purpose of fulfilling orders or communicating with customers, partners, or suppliers regarding orders.
-1. Newly purchased "Credits" will be added to your Account once the payment process has completed successfully.
-1. Credits have a usage lifetime of 3 months. Purchase of new credits will extend the lifetime of your existing credits.
-1. Validation reports for customers using "Credits" plan are availble @@@.
-1. The Service is non-refundable. There will be no refunds for credits unused with an open account. In order to treat everyone equally, no exceptions will be made.
-1. All fees are exclusive of all taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes, levies, or duties, excluding only European Union value added tax (EU VAT).
+1. The _Service_ uses fastsping.com "FastSpring", 11 W. Victoria Street, Suite 207A, Santa Barbara, CA 93101, to receive _Your_ payment.
+1. FastSpring offers several ways to execute payments. When you pay via FastSpring, FastSpring will also collect personal information to secure the payment. The data collected by Fastspring will be used according to [Fastspring's privacy policy](http://www.fastspring.com/privacy.php)
+1. Every time the _Service_ fetches and validates a _page_ upon _Your_ request, one Credit per page is deducted from your account. 
+1. Newly purchased _Credits_ will be added to _Your_ Account once the payment process has completed successfully.
+1. Unused _Credits_ have a lifetime of 3 months. Purchase of new _Credits_ will extend the lifetime of _Your_ existing _Credits_. There is no refund for unused and unexpired Credits
+1. The Service is non-refundable. There will be no refunds for unused _Credits_ upon closure of an _Account_. 
+1. The collection of fees and taxes is determined by Fastspring. All fees are exclusive of all taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes, levies, or duties, excluding only European Union value added tax (EU VAT). VAT will be determined by Fastspring. 
 
 # D. Cancellation and Termination
 
@@ -103,3 +96,9 @@ We currently do not offer to Customers an access to the Service via an API (Appl
 1. You expressly understand and agree that W3C shall not be liable for any direct, indirect, incidental, special, consequential or exemplary damages, including but not limited to, damages for loss of profits, goodwill, use, data or other intangible losses (even if W3C has been advised of the possibility of such damages), resulting from: (i) the use or the inability to use the service; (ii) the cost of procurement of substitute goods and services resulting from any goods, data, information or services purchased or obtained or messages received or transactions entered into through or from the service; (iii) unauthorized access to or alteration of your transmissions or data; (iv) statements or conduct of any third party on the service; (v) or any other matter relating to the service.
 1. The failure of W3C to exercise or enforce any right or provision of the Terms of Service shall not constitute a waiver of such right or provision. The Terms of Service constitutes the entire agreement between you and W3C and govern your use of the Service, superseding any prior agreements between you and W3C (including, but not limited to, any prior versions of the Terms of Service). You agree that these Terms of Service and Your use of the Service are governed under the laws of France. The place of Trial will be Grasse/France.
 1. Questions about the Terms of Service should be sent to validator-suite-contact@w3.org.
+
+## D. No Abuse
+
+1. You may not use the Service for any illegal or unauthorized purpose. You must not, in the use of the Service, violate any laws in your jurisdiction (including but not limited to copyright or trademark laws).
+1. Violation of any of the terms below will result in the termination of your Account. While W3C prohibits such conduct and Content on the Service, you understand and agree that W3C cannot be responsible for the Content posted on the Service and you nonetheless may be exposed to such materials. You agree to use the Service at your own risk.
+
