@@ -6,7 +6,7 @@ _This relates to [issue #192 "Integrate the Validator Suite "Terms of Service" p
 ***
 # Terms of Service for Validator - Suite
 
-**By using the Validator Suite, You agree with the following Terms of Service. **
+** By using the Validator Suite, You agree with the following Terms of Service.**
 
 ## A. Legal entity
 
