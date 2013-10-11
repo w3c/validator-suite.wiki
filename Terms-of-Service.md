@@ -72,27 +72,33 @@ The Service is hosted by:
 1. After using the _Service_ to validate your website content you may claim: __"We have used the W3C Validator Suite"__ and display the "W3C Validator Suite badge" on your website as detailed on the [W3C Validator Suite logos page](https://validator-suite.w3.org/logos).
 1. When the above criteria cease to apply, _You_ **MUST** remove the logos. 
 
-## G. Availability
+## G. Availability & Statements
 
 1. The _Service_ makes no guarantee of availability of the W3C Validator Suite. The Service is provided on an `as is` and `as available` basis. In the event the W3C Validator Suite validation service does not deliver any results, _You_ may contact the _Service_ for help. Any direct or indirect damages resulting from unavailability of the _Service_ are hereby expressly excluded.
+1. All software can have bugs. This is no different for the Validator Suite. The _Service_ provides the Validator Suite `as is` and declines any responsibility for false or inaccurate validation reports. 
 
-## G. Other Conditions
+## H. Disclaimer
 
-1. Your use of the Service is at your sole risk. 
-1. Support for W3C services is only available in English, via email.
-1. You understand that W3C uses third party vendors and hosting partners to provide the necessary hardware, software, networking, storage, and related technology required to run the Service.
-1. You must not modify, adapt or hack the Service or modify another website so as to falsely imply that it is associated with the Service, W3C, or any other W3C service.
-1. You agree not to reproduce, duplicate, copy, sell, resell or exploit any portion of the Service, use of the Service, or access to the Service without the express written permission by W3C.
-1. We may, but have no obligation to, remove Content and Accounts containing Content that we determine in our sole discretion are unlawful, offensive, threatening, libelous, defamatory, pornographic, obscene or otherwise objectionable or violates any party's intellectual property or these Terms of Service.
-1. Verbal, physical, written or other abuse (including threats of abuse or retribution) of any W3C customer, employee, member, or officer will result in immediate account termination.
-1. You understand that the technical processing and transmission of the Service, including your Content, may be transfered unencrypted and involve (a) transmissions over various networks; and (b) changes to conform and adapt to technical requirements of connecting networks or devices.
-1. W3C does not warrant that (i) the service will meet your specific requirements, (ii) the service will be uninterrupted, timely, secure, or error-free, (iii) the results that may be obtained from the use of the service will be accurate or reliable, (iv) the quality of any products, services, information, or other material purchased or obtained by you through the service will meet your expectations, and (v) any errors in the Service will be corrected.
-1. You expressly understand and agree that W3C shall not be liable for any direct, indirect, incidental, special, consequential or exemplary damages, including but not limited to, damages for loss of profits, goodwill, use, data or other intangible losses (even if W3C has been advised of the possibility of such damages), resulting from: (i) the use or the inability to use the service; (ii) the cost of procurement of substitute goods and services resulting from any goods, data, information or services purchased or obtained or messages received or transactions entered into through or from the service; (iii) unauthorized access to or alteration of your transmissions or data; (iv) statements or conduct of any third party on the service; (v) or any other matter relating to the service.
-1. The failure of W3C to exercise or enforce any right or provision of the Terms of Service shall not constitute a waiver of such right or provision. The Terms of Service constitutes the entire agreement between you and W3C and govern your use of the Service, superseding any prior agreements between you and W3C (including, but not limited to, any prior versions of the Terms of Service). You agree that these Terms of Service and Your use of the Service are governed under the laws of France. The place of Trial will be Grasse/France.
-1. Questions about the Terms of Service should be sent to validator-suite-contact@w3.org.
+**1. The _Service_ shall not be liable for any direct, indirect, incidental, special, consequential or exemplary damages, including but not limited to, damages for loss of profits, goodwill, use, data or other intangible losses (even if W3C has been advised of the possibility of such damages), resulting from: (i) the use or the inability to use the service; (ii) the cost of procurement of substitute goods and services resulting from any goods, data, information or services purchased or obtained or messages received or transactions entered into through or from the service; (iii) unauthorized access to or alteration of your transmissions or data; (iv) statements or conduct of any third party on the service; (v) or any other matter relating to the service.**
+**1. Validator Suite is PROVIDED `AS IS.` The entire risk of using the Validator Suite is assumed by _You_. The _Service_ expressly disclaims any warranties (express, implied, or otherwise), including implied warranties of merchantability, non-infringement, fitness for a particular purpose, or title, related to the Contribution or the Specification. IN NO EVENT WILL ANY PARTY BE LIABLE TO ANY OTHER PARTY FOR LOST PROFITS OR ANY FORM OF INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES OF ANY CHARACTER FROM ANY CAUSES OF ACTION OF ANY KIND WITH RESPECT TO THIS SERVICE, WHETHER BASED ON BREACH OF CONTRACT, TORT (INCLUDING NEGLIGENCE), OR OTHERWISE, AND WHETHER OR NOT THE OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.**
+1. _You_ understand that the technical processing and transmission of the Service, including your Content, may be transfered unencrypted and involve (a) transmissions over various networks; and (b) changes to conform and adapt to technical requirements of connecting networks or devices.
+1. The _Service_ does not warrant that (i) the service will meet your specific requirements, (ii) the service will be uninterrupted, timely, secure, or error-free, (iii) the results that may be obtained from the use of the service will be accurate or reliable, (iv) the quality of any products, services, information, or other material purchased or obtained by you through the service will meet your expectations, and (v) any errors in the Service will be corrected.
 
-## D. No Abuse
+## I. No Abuse
 
 1. You may not use the Service for any illegal or unauthorized purpose. You must not, in the use of the Service, violate any laws in your jurisdiction (including but not limited to copyright or trademark laws).
-1. Violation of any of the terms below will result in the termination of your Account. While W3C prohibits such conduct and Content on the Service, you understand and agree that W3C cannot be responsible for the Content posted on the Service and you nonetheless may be exposed to such materials. You agree to use the Service at your own risk.
+1. We may, but have no obligation to, remove Content and Accounts containing Content that we determine in our sole discretion are unlawful, offensive, threatening, libelous, defamatory, pornographic, obscene or otherwise objectionable or violates any party's intellectual property or these Terms of Service.
+1. Violation of any of the Terms of Service will result in the termination of your _Account_. 
+1. Verbal, physical, written or other abuse (including threats of abuse or retribution) of any W3C customer, employee, member, or officer will result in immediate account termination.
+1. The _Service_ is not responsible for third party illegal or harmful content. While the the _Service_ prohibits such conduct and content, _You_ understand and agree that the _Service_ is not responsible for Content from validation of third party _web sites_. _You_ understand that _You_ may be exposed to such materials. You use the Service at your own risk.
+
+## K. Other Conditions
+
+1. Support by the _Service_ is only available in English, via email from the address validator-suite-contact@w3.org.
+1. _You_ understand that the _Service_ uses third party vendors and hosting partners to provide the necessary hardware, software, networking, storage, and related technology required to run the Service.
+1. The failure of W3C to exercise or enforce any right or provision of the Terms of Service shall not constitute a waiver of such right or provision. 
+1. These Terms of Service and _Your_ use of the _Service_ are governed under the laws of France. The place of Trial will be Grasse/France.
+1. Questions about the Terms of Service should be sent to validator-suite-contact@w3.org.
+
+
 
