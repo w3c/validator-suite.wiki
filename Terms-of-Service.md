@@ -6,7 +6,7 @@ _This relates to [issue #192 "Integrate the Validator Suite "Terms of Service" p
 ***
 # Terms of Service for Validator - Suite
 
-## Legal entity
+## A. Legal entity
 
 By using the Validator Suite, You enter into an agreement with 
 
@@ -26,22 +26,25 @@ By using the Validator Suite, You enter into an agreement with
 
 under the following Terms and Conditions ("Terms of Service"):
 
-## Definitions
-1. `_Service_` means the W3C Validator Suite with usual service at https://validator-suite.w3.org/
-2. `_You_` and  `_Your_` means the legal entity that sends an HTTP request to W3C Validator Suite
-3. `_Starting_` URI means the URI that You entered as the starting point for the validation of the W3C Validator Suite.
-4. A `_page_` is a fetched object of type text/html behind a HTTP or HTTPS URI with the same fully qualified domain authority component as given by the Starting URI.
-5. `_web_` site encompasses all HTTP and/or HTTPS resources with the same fully qualified domain authority component as given by the Starting URI that can be crawled from the Starting URI.
+## B. Definitions
+1. _Service_ means the W3C Validator Suite with usual service at https://validator-suite.w3.org/ as operated by GEIE ERCIM
+1. _You_ and  _Your_ means the legal entity that sends an HTTP request to W3C Validator Suite
+1. _Starting_ URI means the URI that You entered as the starting point for the validation of the W3C Validator Suite.
+1. A _page_ is a fetched object of type text/html behind a HTTP or HTTPS URI with the same fully qualified domain authority component as given by the Starting URI.
+1. _web site_ encompasses all HTTP and/or HTTPS resources with the same fully qualified domain authority component as given by the Starting URI that can be crawled from the Starting URI.
+1. _Payment_ means the successful completion of the Partner Payment program for the validation size/class as chosen by You.
 
 Violation of any of the terms below will result in the termination of your Account. While W3C prohibits such conduct and Content on the Service, you understand and agree that W3C cannot be responsible for the Content posted on the Service and you nonetheless may be exposed to such materials. You agree to use the Service at your own risk.
 
-# A. Account Terms
+## C. Account 
 
-1. You must be a human. Accounts registered by "bots" or other automated methods are not permitted.
-1. You must provide your legal full name, a valid email address, and any other information requested in order to complete the signup process.
-1. Your login may only be used by one person - a single login shared by multiple people is not permitted. You may create separate logins for as many people as your plan allows.
-1. You are responsible for maintaining the security of your account and password. W3C cannot and will not be liable for any loss or damage from your failure to comply with this security obligation.
+1. In order to use the W3C Validator Suite, _You_ must apply for an account with the W3C Validator Suite. 
+1. _You_ promise to use a secure password and react promptly to security incidents. _You_ are responsible for maintaining the security of _Your_ account and password. The _Service_ is not liable for any loss or damage in case of a security incident on _Your_ account that is not caused by a voluntary act or gross negligence of the _Service_. The _Service_ is free to delete _Your_ account in case of a security incident or in case _You_ do not react in a timely manner.
+1. You must provide _Your_ Name and a valid email address in order to create an account. Information given is used only for payment, the completion of the service and for the purposes specified in the [Privacy Policy](https://github.com/w3c/validator-suite/wiki/Privacy-Policy).
+1. The _Service_ is not responsible for data collection and use by third party services you interact directly with. This includes Payment and third party validation components. 
 1. You are responsible for all Content posted and activity that occurs under your account.
+
+
 1. You may not use the Service for any illegal or unauthorized purpose. You must not, in the use of the Service, violate any laws in your jurisdiction (including but not limited to copyright or trademark laws).
 
 # B. API Terms
