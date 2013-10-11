@@ -43,6 +43,7 @@ The Service is hosted by:
 1. You must provide _Your_ Name and a valid email address in order to create an account. Information given is used only for payment, the completion of the service and for the purposes specified in the [Privacy Policy](https://github.com/w3c/validator-suite/wiki/Privacy-Policy).
 1. The _Service_ is not responsible for data collection and use by third party services you interact directly with. This includes Payment and third party validation components. 
 1. You are responsible for all Content posted and activity that occurs under your account.
+1. You can cancel your account at any time by submitting a cancellation request to the _Service_ Support Team. All remaining _Credits_ will be lost. 
 1. The _Service_ may close and delete _Your_ _Account_ if it remains unused for more than 12 consecutive month
 
 # D. Payment &amp; Credits
@@ -55,24 +56,11 @@ The Service is hosted by:
 1. The Service is non-refundable. There will be no refunds for unused _Credits_ upon closure of an _Account_. 
 1. The collection of fees and taxes is determined by Fastspring. All fees are exclusive of all taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes, levies, or duties, excluding only European Union value added tax (EU VAT). VAT will be determined by Fastspring. 
 
-# D. Cancellation and Termination
+# E. Copyright and Content Ownership
 
-1. You are solely responsible for properly canceling your account. You can cancel your account at any time by submitting a cancellation request to the Service Support Team (Logged-in users can find the Support link in the global navigation bar at the top of the screen).
-1. All of your Content will be immediately deleted from the Service upon cancellation. This information can not be recovered once your account is cancelled.
-1. If you cancel the Service before before using all your Service credits, your cancellation will take effect immediately and there will be no refunds for unused Service credits.
-1. W3C, in its sole discretion, has the right to suspend or terminate your account and refuse any and all current or future use of the Service, or any other W3C service, for any reason at any time. Such termination of the Service will result in the deactivation or deletion of your Account or your access to your Account, and the forfeiture and relinquishment of all Content in your Account. W3C reserves the right to refuse service to anyone for any reason at any time.
-
-# E. Modifications to the Service and Prices
-
-1. W3C reserves the right at any time and from time to time to modify or discontinue, temporarily or permanently, the Service (or any part thereof) with or without notice.
-1. Prices of all Services, are subject to change with or without notice. Such notice may be provided at any time by posting the changes to the Service itself.
-1. W3C shall not be liable to you or to any third party for any modification, price change, suspension or discontinuance of the Service.
-
-# F. Copyright and Content Ownership
-
-1. We claim no intellectual property rights over the material you provide to the Service. Your profile and materials uploaded remain yours.
-1. W3C does not pre-screen Content, but W3C and its designee have the right (but not the obligation) in their sole discretion to refuse or remove any Content that is available via the Service.
-1. You shall defend W3C against any claim, demand, suit or proceeding made or brought against W3C by a third party alleging that Your Content, or Your use of the Service in violation of this Agreement, infringes or misappropriates the intellectual property rights of a third party or violates applicable law, and shall indemnify W3C for any damages finally awarded against, and for reasonable attorney’s fees incurred by, W3C in connection with any such claim, demand, suit or proceeding; provided, that W3C (a) promptly gives You written notice of the claim, demand, suit or proceeding; (b) gives You sole control of the defense and settlement of the claim, demand, suit or proceeding (provided that You may not settle any claim, demand, suit or proceeding unless the settlement unconditionally releases W3C of all liability); and (c) provides to You all reasonable assistance, at Your expense.
+1. By using W3C Validator Suite, _You_ give the _Service_ a license to copy and use the content for the valdiation and the creation of the reports. 
+1. _You_ maintain that _You_ have sufficient rights to give the _Service_ the right to fetch, copy and validate the _web site_ indicated in the _Starting page_ and create report pages. 
+1. _You_ will hold the _Service_ harmless against any claim, demand, suit or proceeding made or brought against the _Service_ by any third party alleging illegal copying or use or creation of reports on validation of _web sites_ or _pages_.
 1. The look and feel of the Service is copyright ©2013 W3C. All rights reserved. You may not duplicate, copy, or reuse any portion of the HTML/CSS, Javascript, or visual design elements or concepts without express written permission from W3C.
 
 # G. Trademarks
