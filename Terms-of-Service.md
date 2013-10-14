@@ -14,7 +14,7 @@ The Service is hosted by:
 
     European Economic Interest Grouping (GEIE),
     European Research Consortium for Informatics and Mathematics (ERCIM)
-    Sort: GEIE ERCIM
+    Short: GEIE ERCIM
     
     2004 Route des Lucioles - Sophia Antipolis
     06410 Biot
@@ -24,21 +24,21 @@ The Service is hosted by:
     E-mail: contact@ercim.eu
     RCS Antibes 388 389 421
     VAT Number: FR07 388 389 421
-    Manager: Jérôme Chailloux (jerome.chailloux@ercim.eu)
+    Manager: Jérôme Chailloux
 
 ## B. Definitions
 1. _Service_ means the W3C Validator Suite with usual service at https://validator-suite.w3.org/ as operated by GEIE ERCIM
-1. _You_ and  _Your_ means the legal entity that sends an HTTP request to W3C Validator Suite
+1. _You_ and  _Your_ means the legal entity that uses the W3C Validator Suite
 1. _Starting_ URI means the URI that You entered as the starting point for the validation of the W3C Validator Suite.
-1. A _page_ is a fetched object of type text/html behind a HTTP or HTTPS URI with the same fully qualified domain authority component as given by the Starting URI.
-1. _web site_ encompasses all HTTP and/or HTTPS resources with the same fully qualified domain authority component as given by the Starting URI that can be crawled from the Starting URI.
-1. _Payment_ means the successful completion of the Partner Payment program for the validation size/class as chosen by You.
+1. A _page_ is an HTML file and the associated CSS files.
+1. _web site_ encompasses all pages with the same fully qualified domain authority component as given by the Starting URI that can be crawled from the Starting URI.
+1. _Payment_ means the successful completion of the Partner Payment program for the validation pack as chosen by You.
 1. _Credits_ are the amount of page validations that _You_ have in your account.
 1. _Account_ is _Your_ identity registered with the _Service_ that _You_ can access with a login name and a secret only available to _You_ and that can store _Credits_ and trigger validations. 
 
 ## C. Account 
 
-1. In order to use the W3C Validator Suite, _You_ must apply for an account with the W3C Validator Suite. 
+1. In order to use the W3C Validator Suite, _You_ must register to the W3C Validator Suite. 
 1. _You_ promise to use a secure password and react promptly to security incidents. _You_ are responsible for maintaining the security of _Your_ account and password. The _Service_ is not liable for any loss or damage in case of a security incident on _Your_ account that is not caused by a voluntary act or gross negligence of the _Service_. The _Service_ is free to delete _Your_ account in case of a security incident or in case _You_ do not react in a timely manner.
 1. You must provide _Your_ Name and a valid email address in order to create an account. Information given is used only for payment, the completion of the service and for the purposes specified in the [Privacy Policy](https://github.com/w3c/validator-suite/wiki/Privacy-Policy).
 1. The _Service_ is not responsible for data collection and use by third party services you interact directly with. This includes Payment and third party validation components. 
@@ -52,7 +52,6 @@ The Service is hosted by:
 1. FastSpring offers several ways to execute payments. When you pay via FastSpring, FastSpring will also collect personal information to secure the payment. The data collected by Fastspring will be used according to [Fastspring's privacy policy](http://www.fastspring.com/privacy.php)
 1. Every time the _Service_ fetches and validates a _page_ upon _Your_ request, one Credit per page is deducted from your account. 
 1. Newly purchased _Credits_ will be added to _Your_ Account once the payment process has completed successfully.
-1. Unused _Credits_ have a lifetime of 3 months. Purchase of new _Credits_ will extend the lifetime of _Your_ existing _Credits_. There is no refund for unused and unexpired Credits
 1. The Service is non-refundable. There will be no refunds for unused _Credits_ upon closure of an _Account_. 
 1. The collection of fees and taxes is determined by Fastspring. All fees are exclusive of all taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes, levies, or duties, excluding only European Union value added tax (EU VAT). VAT will be determined by Fastspring. 
 
