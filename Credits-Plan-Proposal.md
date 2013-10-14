@@ -49,9 +49,9 @@ I would imagine at the "Up to 1000" pages and the way I read it is that we can r
 
 The proposed prices for the "Credits plan" reflects some internal and external discussions and the comparaison with some competitors ( https://sitevalidator.com/ and http://powermapper.com ):
 * "tiny":    200 pages,   19€ $27 (i.e. 0.10€ per page)   
-* "small":  1,000 pages,  49€ $70 (i.e. 0.05€ per page)
-* "medium": 4,000 pages,  99€ $140 (i.e. 0.025€ per page) 
-* "large": 20,000 pages, 199€ $280 (i.e. 0.01€ per page)
+* "small":  1,000 pages,  49€ $69 (i.e. 0.05€ per page)
+* "medium": 4,000 pages,  99€ $139 (i.e. 0.025€ per page) 
+* "large": 20,000 pages, 199€ $279 (i.e. 0.01€ per page)
 
 PowerMapper: 15k/mo 35€, 45k/mo 99€, 90k/mo 199€
 
