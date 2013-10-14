@@ -20,3 +20,7 @@ We welcome your feedback and ideas feel free to send us an email to validator-su
 
 Thank you for building a better Web,<br />
 W3C Validator Suite team
+
+----
+You have chosen to receive news about the W3C Validator Suite service.
+Edit your settings or unsubscribe at: https://validator-suite.w3.org/account
