@@ -13,7 +13,7 @@ You decide and allocate your credits accordingly. Additional credits may be adde
 
 We know you trust W3C to provide expert Website validation. We hope this plan and pricing evolution further supports your goal to create a quality Web experience for your Web site users.
 
-To thank you for your involvement during our beta period, we have decided to provide you 20 free page validations that have been credited on your account.<br />
+We have credited your account with 20 free page validations to let you test this new offering.<br />
 https://validator-suite-dev.w3.org/jobs
 
 We welcome your feedback and ideas feel free to send us an email to validator-suite-customers@w3.org.
