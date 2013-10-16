@@ -16,17 +16,16 @@
 
 ## hosey.w3.org (aka vs-backend.w3.org)
 
-* Physical server not yet managed by Puppet (only backups are in the Puppet scope)
+* Physical server managed by Puppet
 * VS backend server that runs the `PROD` VS instance and assertors
 * Connect as user `validator`
 * Instances are expected to live under the `screen` session named `validator`
-* You need to export your SSH key to pull from the repository (can't do that under `screen`)
 * Not accessible from the outside, web connections are proxied to that server from the frontend servers
 * Runs a nginx server locally for calling the i18n-checker assertor (`/etc/nginx/sites-enabled/i18n-checker`)
 
 ## ernst.w3.org (aka vs-backend-dev.w3.org)
 
-* Physical server managed by Puppet
+* Virtual server managed by Puppet
 * VS backend server that runs the `DEV` VS instance and assertors
 * Similar to `hosey.w3.org` but for developments
 
@@ -60,7 +59,7 @@ If you ever make a mistake (like closing a window), please make sure to follow t
 ### update code
 
 ```bash
-ssh -A validator@vs-backend-dev.w3.org
+ssh validator@vs-backend-dev.w3.org
 cd ~/validator-suite-SNAPSHOT
 git pull
 ```
@@ -82,13 +81,13 @@ Resets the whole database and adds the root users.
 ## production instance
 
 * https://validator-suite.w3.org
-* runs on `vs-backend.w3.org` on port `12000`
+* runs on `vs-backend.w3.org` on port `9000` (Play default HTTP port)
 * uses `conf/prod.conf`
 
 ### update code
 
 ```bash
-ssh -A validator@vs-backend.w3.org
+ssh validator@vs-backend.w3.org
 cd ~/validator-suite-PROD
 git pull
 ```
