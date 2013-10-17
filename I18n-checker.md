@@ -1,27 +1,31 @@
-## ngninx+fastcgi
+## ngninx + FastCGI
 
-### install
+### Install
 
 ``` bash
-apt-get install nginx php5-cgi php5-intl php5-curl
+apt-get install nginx nginx-light php5-fpm php5-intl php5-curl
+cd ~validator
 hg clone https://dvcs.w3.org/hg/i18n-checker/
-cd PATH_TO_VALIDATOR_SUITE
-cp conf/i18n-checker/i18-checker.conf /etc/nginx/sites-available/i18n-checker.conf
-ln -s /etc/nginx/sites-available/i18n-checker.conf /etc/nginx/sites-enabled/
-cp conf/i18n-checker/php-fcgi /etc/init.d/php-fcgi
-service php-fcgi restart
-service nginx restart
+mkdir i18n-checker/logs
+chown www-data:validator i18n-checker/logs
+cp PATH_TO_VALIDATOR_SUITE/conf/i18n-checker/i18n-checker /etc/nginx/sites-available/i18n-checker
+cd /etc/nginx/sites-enabled/
+rm default
+ln -s ../sites-available/i18n-checker.conf .
+mkdir -p /var/log/nginx/w3.org/i18n-checker
+service php5-fpm start
+service nginx configtest && service nginx restart
 ```
 
-### test
+### Test
 
 ``` bash
 GET 'http://localhost:11010/check.php?uri=http%3A%2F%2Fwww.w3.org&format=xml'
 ```
 
-### documentation
+### Documentation
 
-* http://nginxlibrary.com/php-fastcgi/
+* http://wiki.nginx.org/PHPFcgiExample
 
 ## Quercus-related stuff
 
