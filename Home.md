@@ -25,9 +25,10 @@
 * [[Graphite server|graphite]]
 * [[Notes|notes]]
 * [[VirtualBox notes|Virtualbox-notes]]
-* [Auto-generated scaladoc](https://atkins.w3.org/validator-suite/scaladoc/) __TODO__ Needs improvements see [#143](https://github.com/w3c/validator-suite/issues/143).
+* [Auto-generated scaladoc](https://atkins.w3.org/validator-suite/scaladoc/)
 
 # Business
+* __TODO__ Customer support
 * __TODO__ Document business and communication ideas (testimonials, promotion...)
 * [W3C Comm Team wiki page for Validator Suite](https://www.w3.org/2008/pr-firm/wiki/ValidatorSuite)
 * [[Credits Plan proposal|Credits-Plan-Proposal]]
