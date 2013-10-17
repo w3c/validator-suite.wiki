@@ -3,7 +3,7 @@
 ### Install
 
 ``` bash
-apt-get install nginx nginx-light php5-fpm php5-intl php5-curl
+apt-get install nginx nginx-light php5-fpm php5-intl php5-curl php5-tiny
 cd ~validator
 hg clone https://dvcs.w3.org/hg/i18n-checker/
 mkdir i18n-checker/logs
