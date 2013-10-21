@@ -29,7 +29,8 @@
 
 # Business
 * __TODO__ Customer support
-* __TODO__ Document business and communication ideas (testimonials, promotion...)
+* __TODO__ Document business and communication ideas ([[Testimonials|VS-Testimonials]], promotion...)
+* [Weekly Reports](https://www.w3.org/2013/10/ValidatorSuite/reports/)
 * [W3C Comm Team wiki page for Validator Suite](https://www.w3.org/2008/pr-firm/wiki/ValidatorSuite)
 * [[Credits Plan proposal|Credits-Plan-Proposal]]
 * [[Privacy Policy|Privacy-Policy]]
