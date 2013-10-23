@@ -10,7 +10,7 @@ chown www-data:validator i18n-checker/logs
 cp PATH_TO_VALIDATOR_SUITE/conf/i18n-checker/i18n-checker /etc/nginx/sites-available/i18n-checker
 cd /etc/nginx/sites-enabled/
 rm default
-ln -s ../sites-available/i18n-checker.conf .
+ln -s ../sites-available/i18n-checker .
 mkdir -p /var/log/nginx/w3.org/i18n-checker
 service php5-fpm start
 service nginx configtest && service nginx restart
