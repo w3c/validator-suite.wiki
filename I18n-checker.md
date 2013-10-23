@@ -2,11 +2,10 @@
 
 ### Install
 
-``` bash
-apt-get install nginx nginx-light php5-fpm php5-intl php5-curl php5-tidy
+```bash
+apt-get install mercurial nginx nginx-light php5-fpm php5-intl php5-curl php5-tidy
 cd ~validator
 hg clone https://dvcs.w3.org/hg/i18n-checker/
-mkdir i18n-checker/logs
 chown www-data:validator i18n-checker/logs
 cp PATH_TO_VALIDATOR_SUITE/conf/i18n-checker/i18n-checker /etc/nginx/sites-available/i18n-checker
 cd /etc/nginx/sites-enabled/
