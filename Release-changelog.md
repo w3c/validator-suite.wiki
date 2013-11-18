@@ -6,4 +6,5 @@
 * added modal dialog for the register form: #297
 * fixed sorting of resources in a grouped by message report: #342
 * fixed referrer lost in some cases: #309
+* fixed missing Accept-Language header producing unexpected errors on some customers websites (#346)
 
