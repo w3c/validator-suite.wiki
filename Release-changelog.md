@@ -1,6 +1,7 @@
 # November 18th 2013
 
-* lots of refactoring regarding forms, serveral message fixes as a result and full asynchronism (#278, #332)
+* lots of refactoring regarding forms, several message fixes as a result and full asynchronism (#278, #332)
+* refactoring and some reorganization of the language file
 * added Collapse/Expand all button: #318
 * added modal dialog for the register form: #297
 * fixed sorting of resources in a grouped by message report: #342
