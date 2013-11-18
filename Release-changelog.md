@@ -7,4 +7,7 @@
 * fixed sorting of resources in a grouped by message report (#342)
 * fixed referrer lost in some cases (#309)
 * fixed missing Accept-Language header producing unexpected errors on some customers websites (#346)
+* fixed email actor logging (#333)
+* implemented a command to delete users (#340)
+* misc: error page optimizations, logs, styling
 
