@@ -1,9 +1,9 @@
 # VS Team organization
 ## VS Team
 * Product Manager: Jérôme (15%)
-* Technical Lead: Thomas (100%)
 * Marketing & Sales: Bernard (10%), Marilyn (10%)
 * Systems: Vivien (10%)
+* Programmer: Thomas (100%)
 
 ## VS Advisors
 * Advisors: Ralph, Ted
