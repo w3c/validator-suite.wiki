@@ -1,6 +1,7 @@
 ### November 20th 2013
 
-* greatly reduced failures of job creation thanks to a better detection of issues with the entrypoint and more detailed error messages. Also reduces the likeliness of failed jobs (succesfull jobs with 0 pages) Detected issues:
+Greatly reduced failures of job creation thanks to a better detection of issues with the entrypoint and more detailed error messages. Also reduces the likeliness of failed jobs (succesfull jobs with 0 pages) Detected issues:
+
 - connection issues
 - invalid http code (must be either a redirect or a 200)
 - lack of content-type header
