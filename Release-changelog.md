@@ -8,6 +8,7 @@
 - lack of location header when the status is 3xx
 - redirection to another domain or sub-domain (the user is suggested the new URL as the job entrypoint)
 - redirection to an upper-level URL (the job is automatically updated with the final URL)
+
 Related tickets: #188, #227, #291, #347
 
 ### November 18th 2013
