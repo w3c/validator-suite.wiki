@@ -1,4 +1,16 @@
-# November 18th 2013
+### November 20th 2013
+
+* greatly reduced failures of job creation thanks to a better detection of issues with the entrypoint and more detailed error messages. Also reduces the likeliness of failed jobs (succesfull jobs with 0 pages) Detected issues:
+- connection issues
+- invalid http code (must be either a redirect or a 200)
+- lack of content-type header
+- invalid mimetype (the starting point mimetype must be one supported by validator.nu)
+- lack of location header when the status is 3xx
+- redirection to another domain or sub-domain (the user is suggested the new URL as the job entrypoint)
+- redirection to an upper-level URL (the job is automatically updated with the final URL)
+Related tickets: #188, #227, #291, #347
+
+### November 18th 2013
 
 * lots of refactoring regarding forms, several message fixes as a result and full asynchronism (#278, #332)
 * refactoring and some reorganization of the language file
