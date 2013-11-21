@@ -1,3 +1,12 @@
+### November 21th 2013
+
+* ask user confirmation before re-running a job (#305)
+* fixed documentation warnings (closes #324)
+* added registration date on the user model (#319)
+* added the "emails" admin command to get the comma separated list of the emails of opted-in users.
+* assets for email campaign:
+https://validator-suite.w3.org/assets/mailing/campaign1/
+
 ### November 20th 2013
 
 Greatly reduced failures of job creation thanks to a better detection of issues with the entrypoint and more detailed error messages. Also reduces the likeliness of failed jobs (succesfull jobs with 0 pages) Detected issues:
