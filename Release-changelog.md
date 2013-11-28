@@ -1,3 +1,12 @@
+### November 28th 2013
+
+* fix: the run button of a report was not functional
+* fix: legend count was updated when the job data is being streamed (closes #289)
+* fix: added missing language strings
+* enhancement: show an error message if the entrypoint is redirected to a "non-child" URL and ask the user for confirmation instead of updating the job directly.
+* enhancement: close the socket on completed job (#234)
+* misc: mailing campaign 1 assets
+
 ### November 21th 2013
 
 * ask user confirmation before re-running a job (#305)
