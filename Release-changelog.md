@@ -1,3 +1,9 @@
+### December 4th 2013
+
+* fix: the final assertor result of a job was lost (#351)
+* fix: an unexpected event was logged every time a job completed (#279)
+* enhancement: UI changes and style refactoring
+
 ### November 28th 2013
 
 * fix: the run button of a report was not functional
