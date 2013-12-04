@@ -2,7 +2,9 @@
 
 * fix: the final assertor result of a job was lost (#351)
 * fix: an unexpected event was logged every time a job completed (#279)
-* enhancement: UI changes and style refactoring
+* fix: all resources of a grouped assertion were broadcasted in the socket instead of a fixed number of them, resulting in high bandwidth consumption for big jobs when displayed grouped by messages
+* misc UI fixes
+* style refactoring
 
 ### November 28th 2013
 
