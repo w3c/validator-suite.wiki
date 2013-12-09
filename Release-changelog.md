@@ -1,3 +1,13 @@
+### December 9th 2013
+
+* increased the number of credits for the first 3 offers
+    - Tiny: from 200 to 1000
+    - Small: from 1000 to 3000
+    - Medium: from 4000 to 8000
+* added testimonials on the homepage
+* fix: expiration date was not set correctly
+* misc: logs compression, updated report screenshot
+
 ### December 4th 2013
 
 * fix: the final assertor result of a job was lost (#351)
