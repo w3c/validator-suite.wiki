@@ -1,4 +1,4 @@
-## ngninx + FastCGI
+## Nginx + FastCGI
 
 ### Install
 
