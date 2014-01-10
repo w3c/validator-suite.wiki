@@ -8,7 +8,7 @@ cd ~validator
 hg clone https://dvcs.w3.org/hg/i18n-checker/
 chown www-data:validator i18n-checker/logs
 cp PATH_TO_VALIDATOR_SUITE/conf/i18n-checker/etc/php5/fpm/pool.d/www.conf /etc/php5/fpm/pool.d/
-service php5-fpm start
+service php5-fpm restart
 cp PATH_TO_VALIDATOR_SUITE/conf/i18n-checker/etc/nginx/sites-available/i18n-checker /etc/nginx/sites-available/
 cd /etc/nginx/sites-enabled/
 rm default
