@@ -1,3 +1,13 @@
+### January 30th 2014
+
+* Migration to play 2.2
+
+### January 29th 2014
+
+* feature: Coupons
+* updated the internal validators
+* fix: It was impossible to start a job on a website served as "application+xhtml/xml" due to an incorrect content-type parsing
+
 ### December 9th 2013
 
 * increased the number of credits for the first 3 offers
