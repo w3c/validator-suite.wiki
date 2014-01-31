@@ -103,5 +103,5 @@ git pull
 Use `ctrl-c` to stop the previous instance, then restart
 
 ```bash
-target/start -Dconfig.file="conf/prod.conf"
+target/universal/stage/bin/validator-suite -Dconfig.file="conf/prod.conf"
 ```
