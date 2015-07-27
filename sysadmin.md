@@ -1,35 +1,19 @@
-## valid.w3.org (aka vs-frontend.w3.org)
+## Frontend (aka vs-frontend.example.com)
 
-* Virtual server managed by Puppet
-* nginx proxy frontend serving https://validator-suite.w3.org
-* Uses W3C SSL certificates
-* Configuration at `/etc/nginx/nginx.conf` and `/etc/nginx/sites-enabled/validator-suite.w3.org`
-* Takes care of redirecting legacy `https://valid.w3.org` uris
-* Largely based on https://github.com/playframework/Play20/wiki/HTTPServer
+* nginx proxy frontend serving https://validator-suite.example.com
+* Uses SSL certificates
+* Configuration at `/etc/nginx/nginx.conf` and `/etc/nginx/sites-enabled/validator-suite`
+* Based on https://github.com/playframework/Play20/wiki/HTTPServer
 
-## gunter.w3.org (aka vs-frontend-dev.w3.org)
+## Backend (aka vs-backend.example.com)
 
-* Virtual server managed by Puppet
-* nginx proxy frontend serving https://validator-suite-dev.w3.org
-* Configuration at `/etc/nginx/nginx.conf` and `/etc/nginx/sites-enabled/validator-suite-dev.w3.org`
-* Similar to `valid.w3.org` but for developments
-
-## hosey.w3.org (aka vs-backend.w3.org)
-
-* Physical server managed by Puppet
 * VS backend server that runs the `PROD` VS instance and assertors
-* Connect as user `validator`
+* Connect as unprivileged user `validator`
 * Instances are expected to live under the `screen` session named `validator`
-* Not accessible from the outside, web connections are proxied to that server from the frontend servers
+* Not accessible from the outside, web connections are proxied to that server from the frontend server
 * Runs a nginx server locally for calling the i18n-checker assertor (`/etc/nginx/sites-enabled/i18n-checker`)
 
-## ernst.w3.org (aka vs-backend-dev.w3.org)
-
-* Virtual server managed by Puppet
-* VS backend server that runs the `DEV` VS instance and assertors
-* Similar to `hosey.w3.org` but for developments
-
-### some conventions
+## Some conventions
 
 If you ever make a mistake (like closing a window), please make sure to follow this convention:
 * you name the screen windows based on what's running in them
@@ -37,14 +21,13 @@ If you ever make a mistake (like closing a window), please make sure to follow t
 * `PROD` runs the instance in `~/validator-suite-PROD/`
 * `SNAPSHOT` runs in dev mode
 * `PROD` runs in production mode
-* don't `killall java`. Whenever possible, try to understand what's going on and use a proper shutdown
-* don't modify code locally on servers, or at least don't let pending modifications in place
+* don't `killall java`. Whenever possible, try to understand what's going on and use a proper shutdown (`ctrl-c`)
+* Don't modify code locally on servers, or at least don't let pending modifications in place
 
-### screen - survival guide
-
+screen - survival guide:
 * `$ screen -x validator` → connect to screen session `validator`
 * `$ screen -S validator` → create screen session named `validator`
-* `ctrl-a c` → create new window 
+* `ctrl-a c` → create new window
 * `ctrl-a n` → navigate to next window
 * `ctrl-a p` → navigate to previous window
 * `ctrl-a d` → detach from screen
@@ -52,39 +35,39 @@ If you ever make a mistake (like closing a window), please make sure to follow t
 
 ## SNAPSHOT instance
 
-* https://validator-suite-dev.w3.org
-* runs on `vs-backend-dev.w3.org` on port `9000` (Play default HTTP port)
+* https://validator-suite-dev.example.com
+* runs on `vs-backend-dev.exapmle.com` on port `9000` (Play default HTTP port)
 * uses default `conf/application.conf`
 
-### update code
+### Update code
 
 ```bash
-ssh validator@vs-backend-dev.w3.org
+ssh validator@vs-backend-dev.example.com
 cd ~/validator-suite-SNAPSHOT
 git pull
 ```
 
-### reset database with default data
+### Reset database with default data
 
-Resets the whole database and adds the root users.
+Resets the whole database and creates the default users.
 
 ```bash
 ../play/play 'run-main org.w3.vs.Main default'
 ```
 
-### run in dev mode
+### Run in dev mode
 
 ```bash
 ~/play/play run
 ```
 
-## production instance
+## PRODUCTION instance
 
-* https://validator-suite.w3.org
-* runs on `vs-backend.w3.org` on port `9000` (Play default HTTP port)
+* https://validator-suite.exapmle.com
+* runs on `vs-backend.example.com` on port `9000` (Play default HTTP port)
 * uses `conf/prod.conf`
 
-### update code
+### Update code
 
 ```bash
 ssh validator@vs-backend.w3.org
@@ -92,13 +75,13 @@ cd ~/validator-suite-PROD
 git pull
 ```
 
-## stage the project
+## Stage the project
 
 ```bash
 ../play/play clean compile stage
 ```
 
-## start Validator Suite
+## Start Validator Suite
 
 Use `ctrl-c` to stop the previous instance, then restart
 
