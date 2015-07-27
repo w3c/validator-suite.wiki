@@ -1,5 +1,7 @@
 ## Nginx + FastCGI
 
+Notes on how to install the W3C Internationalization Checker locally.
+
 ### Install
 
 ```bash
