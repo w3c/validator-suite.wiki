@@ -9,4 +9,3 @@
 ### Modifiers:
 * `high priority` a critical ticket
 * `medium priority` orients development. Typically the tickets reviewed during a weekly call.
-* `business` used for any non-technical task (comm, legal, ...) or to indicate that a ticket requires a business or legal consideration.
