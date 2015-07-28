@@ -1,6 +1,6 @@
 ## Nginx + FastCGI
 
-Notes on how to install the W3C Internationalization Checker locally.
+Notes on how to install the W3C Internationalization Checker locally to be used as a Validator Suite assertor (see: the `application.assertor.i18n-checker.url` [Validator Suite configuration](https://github.com/w3c/validator-suite/blob/master/conf/application.conf) parameter).
 
 ### Install
 
