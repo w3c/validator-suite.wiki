@@ -11,17 +11,17 @@
 * Connect as unprivileged user `validator`
 * Instances are expected to live under the `screen` session named `validator`
 * Not accessible from the outside, web connections are proxied to that server from the frontend server
-* Runs a nginx server locally for calling the i18n-checker assertor (`/etc/nginx/sites-enabled/i18n-checker`)
+* Runs a nginx server locally for calling the i18n-checker assertor, see: https://github.com/w3c/validator-suite/wiki/I18n-checker
 
 ## Some conventions
 
 If you ever make a mistake (like closing a window), please make sure to follow this convention:
-* you name the screen windows based on what's running in them
+* Name the screen windows based on what's running in them
 * `SNAPSHOT` runs the instance in `~/validator-suite-SNAPSHOT/`
 * `PROD` runs the instance in `~/validator-suite-PROD/`
 * `SNAPSHOT` runs in dev mode
 * `PROD` runs in production mode
-* don't `killall java`. Whenever possible, try to understand what's going on and use a proper shutdown (`ctrl-c`)
+* Don't `killall java`. Whenever possible, try to understand what's going on and use a proper shutdown (`ctrl-c`)
 * Don't modify code locally on servers, or at least don't let pending modifications in place
 
 screen - survival guide:
@@ -36,8 +36,8 @@ screen - survival guide:
 ## SNAPSHOT instance
 
 * https://validator-suite-dev.example.com
-* runs on `vs-backend-dev.exapmle.com` on port `9000` (Play default HTTP port)
-* uses default `conf/application.conf`
+* Runs on `vs-backend-dev.example.com` on port `9000` (Play default HTTP port)
+* Uses default `conf/application.conf`
 
 ### Update code
 
@@ -63,9 +63,9 @@ Resets the whole database and creates the default users.
 
 ## PRODUCTION instance
 
-* https://validator-suite.exapmle.com
-* runs on `vs-backend.example.com` on port `9000` (Play default HTTP port)
-* uses `conf/prod.conf`
+* https://validator-suite.example.com
+* Runs on `vs-backend.example.com` on port `9000` (Play default HTTP port)
+* Uses `conf/prod.conf`
 
 ### Update code
 
