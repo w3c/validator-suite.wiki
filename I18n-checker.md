@@ -1,6 +1,6 @@
 ## Nginx + FastCGI
 
-How to install the W3C Internationalization Checker locally to be used as a Validator Suite assertor (see the `application.assertor.i18n-checker.url` [Validator Suite configuration](https://github.com/w3c/validator-suite/blob/master/conf/application.conf) parameter).
+How to install the [W3C Internationalization Checker](https://github.com/w3c/i18n-checker) locally to be used as a Validator Suite assertor (see the `application.assertor.i18n-checker.url` [Validator Suite configuration](https://github.com/w3c/validator-suite/blob/master/conf/application.conf) parameter).
 
 ### Install
 
@@ -9,9 +9,9 @@ On Debian/Ubuntu based systems.
 Commands to run as root user (or using `sudo`)
 
 ```bash
-apt-get install mercurial nginx nginx-light php5-fpm php5-intl php5-curl php5-tidy
+apt-get install git nginx nginx-light php5-fpm php5-intl php5-curl php5-tidy
 cd ~validator
-hg clone https://dvcs.w3.org/hg/i18n-checker/
+git clone https://github.com/w3c/i18n-checker
 chown www-data:validator i18n-checker/logs
 
 # PHP-FPM
